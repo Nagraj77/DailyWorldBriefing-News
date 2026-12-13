@@ -1,0 +1,126 @@
+{
+  "kind": "weekly",
+  "edition_date": "2026-12-13",
+  "generated_at": "2026-12-13T14:45:55.304854+05:30",
+  "model": "local-rss-digest-v1",
+  "article_count": 130,
+  "source_coverage": [
+    {
+      "source": "The Times of India",
+      "queries_attempted": 3,
+      "query_types": [
+        "publication",
+        "priority-topic search",
+        "editorial search"
+      ],
+      "raw_rss_hits": 300,
+      "unique_articles_after_deduplication": 27,
+      "search_status": "RSS results found",
+      "content_access": "RSS/search-index title and short description only; article body not fetched"
+    },
+    {
+      "source": "The Hindu",
+      "queries_attempted": 3,
+      "query_types": [
+        "publication",
+        "priority-topic search",
+        "editorial search"
+      ],
+      "raw_rss_hits": 300,
+      "unique_articles_after_deduplication": 33,
+      "search_status": "RSS results found",
+      "content_access": "RSS/search-index title and short description only; article body not fetched"
+    },
+    {
+      "source": "The Indian Express",
+      "queries_attempted": 3,
+      "query_types": [
+        "publication",
+        "priority-topic search",
+        "editorial search"
+      ],
+      "raw_rss_hits": 300,
+      "unique_articles_after_deduplication": 25,
+      "search_status": "RSS results found",
+      "content_access": "RSS/search-index title and short description only; article body not fetched"
+    },
+    {
+      "source": "Hindustan Times",
+      "queries_attempted": 3,
+      "query_types": [
+        "publication",
+        "priority-topic search",
+        "editorial search"
+      ],
+      "raw_rss_hits": 300,
+      "unique_articles_after_deduplication": 18,
+      "search_status": "RSS results found",
+      "content_access": "RSS/search-index title and short description only; article body not fetched"
+    },
+    {
+      "source": "The Economic Times",
+      "queries_attempted": 3,
+      "query_types": [
+        "publication",
+        "priority-topic search",
+        "editorial search"
+      ],
+      "raw_rss_hits": 300,
+      "unique_articles_after_deduplication": 13,
+      "search_status": "RSS results found",
+      "content_access": "RSS/search-index title and short description only; article body not fetched"
+    },
+    {
+      "source": "Financial Express",
+      "queries_attempted": 3,
+      "query_types": [
+        "publication",
+        "priority-topic search",
+        "editorial search"
+      ],
+      "raw_rss_hits": 300,
+      "unique_articles_after_deduplication": 4,
+      "search_status": "RSS results found",
+      "content_access": "RSS/search-index title and short description only; article body not fetched"
+    },
+    {
+      "source": "Deccan Herald",
+      "queries_attempted": 3,
+      "query_types": [
+        "publication",
+        "priority-topic search",
+        "editorial search"
+      ],
+      "raw_rss_hits": 300,
+      "unique_articles_after_deduplication": 4,
+      "search_status": "RSS results found",
+      "content_access": "RSS/search-index title and short description only; article body not fetched"
+    },
+    {
+      "source": "Official regulators and Government",
+      "queries_attempted": 1,
+      "query_types": [
+        "official updates"
+      ],
+      "raw_rss_hits": 100,
+      "unique_articles_after_deduplication": 0,
+      "search_status": "RSS results found",
+      "content_access": "RSS/search-index title and short description only; article body not fetched"
+    },
+    {
+      "source": "Independent cross-check sources",
+      "queries_attempted": 1,
+      "query_types": [
+        "independent cross-check"
+      ],
+      "raw_rss_hits": 100,
+      "unique_articles_after_deduplication": 6,
+      "search_status": "RSS results found",
+      "content_access": "RSS/search-index title and short description only; article body not fetched"
+    }
+  ],
+  "web_search_enabled": false,
+  "independent_web_citation_count": 0,
+  "status": "success",
+  "note": "Free rule-based digest from RSS/search metadata. No AI API or independent web verification was used. Original headlines and links are preserved. Full article bodies were not fetched; contextual implications require reading the original source."
+}
