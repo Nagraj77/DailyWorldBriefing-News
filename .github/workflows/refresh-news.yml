@@ -1,0 +1,75 @@
+name: Refresh Free News and Publish
+on:
+  schedule:
+    - cron: '2-57/5 * * * *'
+  workflow_dispatch:
+    inputs:
+      kind:
+        description: Edition to generate (all for first setup)
+        type: choice
+        options: [all, auto, daily, weekly, realtime]
+        default: all
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: daily-world-briefing-pages
+  cancel-in-progress: false
+jobs:
+  refresh:
+    # Never consume private repository runner minutes for recurring news.
+    if: github.event.repository.visibility == 'public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r backend/requirements.txt
+      - run: python -m unittest discover -s backend/tests -v
+      - name: Generate due editions and realtime feed
+        id: generate
+        continue-on-error: true
+        env:
+          KIND: ${{ inputs.kind || 'auto' }}
+        run: python -m backend.refresh --kind "$KIND"
+      - name: Commit changed feeds
+        id: commit
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add feed/realtime.json
+          for file in feed/latest.json feed/weekly.json feed/daily-status.json feed/weekly-status.json; do
+            if [ -f "$file" ]; then git add "$file"; fi
+          done
+          if git diff --cached --quiet; then
+            echo 'changed=false' >> "$GITHUB_OUTPUT"
+          else
+            git commit -m 'Refresh published news feeds'
+            git push
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/configure-pages@v5
+        if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+      - name: Prepare Pages site
+        if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        run: |
+          mkdir -p public/feed public/icons
+          cp feed/*.json public/feed/
+          cp web/index.html web/manifest.webmanifest web/sw.js public/
+          cp web/icons/* public/icons/
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        with:
+          path: public
+      - uses: actions/deploy-pages@v4
+        if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        id: deployment
+      - name: Report partial generation failure
+        if: steps.generate.outcome == 'failure'
+        run: exit 1
