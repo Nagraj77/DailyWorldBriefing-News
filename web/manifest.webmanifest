@@ -1,0 +1,16 @@
+{
+  "name": "Daily World Briefing",
+  "short_name": "World Briefing",
+  "description": "Source-attributed news, CA and finance updates, vocabulary learning and reading-habit tracking.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f7f4",
+  "theme_color": "#176b58",
+  "categories": ["news", "education", "finance"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}

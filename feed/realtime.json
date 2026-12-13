@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "kind": "realtime",
+  "title": "Realtime Notifications",
+  "generated_at": "",
+  "polling_target_minutes": 5,
+  "retention_hours": 72,
+  "stories": [],
+  "categories": [
+    "CA, Audit, Tax & Regulation",
+    "Economy, Business & Financial Markets",
+    "India, Politics & Public Policy",
+    "International Affairs & Diplomacy",
+    "Sports",
+    "Technology, Science & AI",
+    "Climate, Environment & Agriculture",
+    "Health",
+    "Education & Society",
+    "Culture & Entertainment",
+    "Other Significant News"
+  ],
+  "source_coverage": [],
+  "editorial_note": "Initial feed placeholder. Run the Refresh Realtime Notifications Feed workflow to populate source-attributed updates.",
+  "provenance": {
+    "collection_method": "Not populated yet",
+    "article_bodies_fetched": false,
+    "paywalls_bypassed": false,
+    "daily_edition_affected": false
+  }
+}
