@@ -554,8 +554,11 @@ def write_feed(kind: str, output_dir: Path) -> None:
     items, coverage = collect_articles(window)
     if not items:
         raise RuntimeError("No RSS/search records were collected. Refusing to generate an unsupported briefing.")
-    markdown_text, structured_stories = build_free_edition(items)
-    model = "local-rss-digest-v1"
+    from backend.intelligent import group_items, fallback, enrich
+    markdown_text, _ = build_free_edition(items)
+    structured_stories = [fallback(g, i) for i, g in enumerate(group_items(items), 1)]
+    enriched_count = enrich(structured_stories)
+    model = "optional-free-ai-rss-draft" if enriched_count else "local-rss-digest-v1"
     web_citations = []
     today = now_ist().date().isoformat()
     title = "Weekly World News Review" if kind == "weekly" else "Daily World News Briefing"
@@ -574,14 +577,15 @@ def write_feed(kind: str, output_dir: Path) -> None:
         "source_coverage": coverage,
         "independent_web_citations": web_citations,
         "web_search_enabled": False,
-        "editorial_note": "Free rule-based digest from RSS/search metadata. No AI API or independent web verification was used. Original headlines and links are preserved. Full article bodies were not fetched; contextual implications require reading the original source.",
+        "editorial_note": "RSS/search metadata digest. Optional AI drafts are labelled per story. No independent web verification was performed. Original headlines and links are preserved. Full article bodies were not fetched; contextual implications require reading the original source.",
         "provenance": {
             "collection_method": "Google News RSS/search-index queries scoped to the seven publications and public official sources",
             "source_metadata": "Original headline, publisher/search source, publication date, short RSS/search preview and article URL",
             "article_bodies_fetched": False,
             "paywalls_bypassed": False,
             "ai_summaries_are_paraphrases": False,
-            "generation_method": "rule-based metadata digest",
+            "generation_method": model,
+            "ai_draft_count": enriched_count,
             "quoted_preview_word_limit": 25,
         },
     }

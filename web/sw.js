@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dwb-shell-v3-4-0';
+const CACHE_NAME = 'dwb-shell-v3-5-0';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', event => {
