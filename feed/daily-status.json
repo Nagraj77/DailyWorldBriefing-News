@@ -1,7 +1,7 @@
 {
   "kind": "daily",
-  "edition_date": "2026-12-13",
-  "generated_at": "2026-12-13T14:44:44.132148+05:30",
+  "edition_date": "2026-12-14",
+  "generated_at": "2026-12-14T08:50:15.332102+05:30",
   "model": "local-rss-digest-v1",
   "article_count": 100,
   "source_coverage": [
@@ -14,7 +14,7 @@
         "editorial search"
       ],
       "raw_rss_hits": 300,
-      "unique_articles_after_deduplication": 14,
+      "unique_articles_after_deduplication": 13,
       "search_status": "RSS results found",
       "content_access": "RSS/search-index title and short description only; article body not fetched"
     },
@@ -27,7 +27,7 @@
         "editorial search"
       ],
       "raw_rss_hits": 300,
-      "unique_articles_after_deduplication": 17,
+      "unique_articles_after_deduplication": 10,
       "search_status": "RSS results found",
       "content_access": "RSS/search-index title and short description only; article body not fetched"
     },
@@ -40,7 +40,7 @@
         "editorial search"
       ],
       "raw_rss_hits": 300,
-      "unique_articles_after_deduplication": 16,
+      "unique_articles_after_deduplication": 12,
       "search_status": "RSS results found",
       "content_access": "RSS/search-index title and short description only; article body not fetched"
     },
@@ -53,7 +53,7 @@
         "editorial search"
       ],
       "raw_rss_hits": 300,
-      "unique_articles_after_deduplication": 16,
+      "unique_articles_after_deduplication": 35,
       "search_status": "RSS results found",
       "content_access": "RSS/search-index title and short description only; article body not fetched"
     },
@@ -65,9 +65,9 @@
         "priority-topic search",
         "editorial search"
       ],
-      "raw_rss_hits": 300,
-      "unique_articles_after_deduplication": 13,
-      "search_status": "RSS results found",
+      "raw_rss_hits": 200,
+      "unique_articles_after_deduplication": 9,
+      "search_status": "RSS results found; Feed/search unavailable: HTTPError",
       "content_access": "RSS/search-index title and short description only; article body not fetched"
     },
     {
@@ -78,8 +78,8 @@
         "priority-topic search",
         "editorial search"
       ],
-      "raw_rss_hits": 235,
-      "unique_articles_after_deduplication": 4,
+      "raw_rss_hits": 274,
+      "unique_articles_after_deduplication": 3,
       "search_status": "RSS results found",
       "content_access": "RSS/search-index title and short description only; article body not fetched"
     },
@@ -92,7 +92,7 @@
         "editorial search"
       ],
       "raw_rss_hits": 300,
-      "unique_articles_after_deduplication": 9,
+      "unique_articles_after_deduplication": 3,
       "search_status": "RSS results found",
       "content_access": "RSS/search-index title and short description only; article body not fetched"
     },
@@ -114,7 +114,7 @@
         "independent cross-check"
       ],
       "raw_rss_hits": 100,
-      "unique_articles_after_deduplication": 11,
+      "unique_articles_after_deduplication": 16,
       "search_status": "RSS results found",
       "content_access": "RSS/search-index title and short description only; article body not fetched"
     }
@@ -122,5 +122,5 @@
   "web_search_enabled": false,
   "independent_web_citation_count": 0,
   "status": "success",
-  "note": "Free rule-based digest from RSS/search metadata. No AI API or independent web verification was used. Original headlines and links are preserved. Full article bodies were not fetched; contextual implications require reading the original source."
+  "note": "RSS/search metadata digest. Optional AI drafts are labelled per story. No independent web verification was performed. Original headlines and links are preserved. Full article bodies were not fetched; contextual implications require reading the original source."
 }
