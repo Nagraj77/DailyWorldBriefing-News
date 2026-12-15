@@ -2,27 +2,426 @@
   "schema_version": 1,
   "kind": "realtime",
   "title": "Realtime Notifications",
-  "generated_at": "2026-12-15T05:13:45.564421+05:30",
+  "generated_at": "2026-12-15T06:24:32.046953+05:30",
   "polling_target_minutes": 5,
   "retention_hours": 72,
   "stories": [
     {
-      "id": "RT-2181195ae39d140f",
-      "title": "India, US sign interim trade deal in Miami on the sidelines of G20 meet",
-      "category": "Economy, Business & Financial Markets",
-      "preview": "India, US sign interim trade deal in Miami on the sidelines of G20 meet The Indian Express",
+      "id": "RT-3de04606ba0779ea",
+      "title": "Wall Street indexes fall 1% as AI concerns persist",
+      "category": "Technology, Science & AI",
+      "preview": "Wall Street indexes fall 1% as AI concerns persist Reuters",
       "published_date": "2026-12-15",
-      "published_at": "2026-12-15T04:28:03+05:30",
-      "first_seen_at": "2026-12-15T05:13:45.564421+05:30",
+      "published_at": "2026-12-15T06:11:15+05:30",
+      "first_seen_at": "2026-12-14T20:59:06.811689+05:30",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "requested_source": "Independent cross-check sources",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T06:11:15+05:30",
+          "preview": "Wall Street indexes fall 1% as AI concerns persist Reuters"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "RT-4a65ad8913e8d9c0",
+      "title": "India-US trade deal: What India gains, what US gets, and which sectors remain protected",
+      "category": "Economy, Business & Financial Markets",
+      "preview": "India-US trade deal: What India gains, what US gets, and which sectors remain protected The Financial Express",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T06:03:56+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "The Financial Express",
+          "requested_source": "Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUWFPTG5TVmhfc3Rla1J3M1ZmMWpDazhfUVJ0TTRVQTc5S3hhWk0tM3l1c0xtajlnMmN2aXVpTzBUcXVyWTkyR0lpbzN4OUR3c0MtT0lSOFIwVFg3YjA2Z2piQVFvaGE1TThoSVpLbnJFQlY1d0M4TExJZGxmV3Y4b1lzeTZWUGNnalpuYkFHbTRENzNRVmtCQ3NXSE5hZERETkFTd1Zkb3BOb3g2Y0FXSS0xTGZsYlJJUVN2NDFETDBqSjlrNUN4MllGQlpxTDVqaVhvakR6ZlXSAd8BQVVfeXFMTXRzeGZkUlVuQTd6eThSdG4wTHpYa25jQ25taWNRdlA2ZHVkRlhZaHBjQ01aRWJldFVwV2lnd2tmX1NYNTRoZDZmTjZ4dk5LZXc2aDFveEJmN0hveTVFemYwRHM3ZkVkQmZIaXZuMEROV0pfVWs3RGE4U3d4d3ZmTGdDOVhSTHNHU05hU2t0WFRWaEhjX2pTX1Fxd2hhaVd6bGQxaWZBVjI3NHJsTHB1TW8tVmJPQW5MUkZtdlp0LTZQc2Jsb2ZoeFFQNXdlVEVDRkdUQkJCUG9oUzlFWDJNcw?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T06:03:56+05:30",
+          "preview": "India-US trade deal: What India gains, what US gets, and which sectors remain protected The Financial Express"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "RT-784726e5f0e2acb8",
+      "title": "G20 Summit dinner: See what's on the menu for world leaders and tech CEOs at Trump's Mar-a-Lago | World News",
+      "category": "International Affairs & Diplomacy",
+      "preview": "G20 Summit dinner: See what's on the menu for world leaders and tech CEOs at Trump's Mar-a-Lago | World News Hindustan Times",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T05:41:49+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "Hindustan Times",
+          "requested_source": "Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVW9LWTlLR0NhVUF3YUdqRjJqbXAyRWxoNWtDNmVYUi1DcllGZHhrc3N0U2hkSldkQ3Nvd291WWEwc1VuRTVHM0VOSU51QnNmYmRxY0VQaEFldHdQTGlVNmQtZTN3XzdrVU0wRlI5TGprMGk1NDJuNkhPcHp2dkNZQ25GRG9TVGFTUWlxYXAwTkhZWDlqcGpjUTJCcnNIcFNtRmZhbHY2MjZkcjZaekRMb3k2LTBrdjc2bUFqSXFHNVVUZnd5aGVWd0ZwZURoS1JWWXBwU2dUbmR2S3dMSDMxajFhTVBmbzNZ0gHuAUFVX3lxTE5WY19raGgxZ2lSQmZHVmNhSUNTdXN5S2Z5SkVqMXV1ZFlNeldKemlnNWx0ZzVrWEpQQzh2dkxqNEVKa2FONHZlUkN5M1pVMVN5Yl9EOVF5X0xwM0pTWWZELVF5WFhQbkhHaVl4T2F2V25wOE1MS28xRFpmYWtGclZid19ZUXBQelM1cERBU1RUTWZmS2JjTktwQUNQamY1ZTduTi1yaFA5ZktobzNLZFlEbnJZel85X3pXb2g5R1d4bEEtcU1fQm5iSWZrSlBnV0VyUTZkWi1tcElkblVGem9HTG45bmZLT0hCeTV1QVE?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T05:41:49+05:30",
+          "preview": "G20 Summit dinner: See what's on the menu for world leaders and tech CEOs at Trump's Mar-a-Lago | World News Hindustan Times"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "RT-88d42389ccd228f5",
+      "title": "India ahead of China, US in global EV battery makers’ race, but there is a funding catch",
+      "category": "International Affairs & Diplomacy",
+      "preview": "India ahead of China, US in global EV battery makers’ race, but there is a funding catch ET Auto",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T05:33:12+05:30",
+      "first_seen_at": "2026-12-14T20:59:06.811689+05:30",
+      "sources": [
+        {
+          "publisher": "ET Auto",
+          "requested_source": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUnRtZmRaRUtidEVveW5nQW1Ec2RsZG8wRjkwazFtNTFmb3VWa3FvX0NxMTBGNEVEc2ZpZnF4TE5LWEo0TXNjXzJzamV6ejMtOFhJTmh3aERNQW5yRGRmR0pBb2J1UkQzSVQ2aHpOWFhOOVdhbVZSamFRcFg2QWdVRlZXQklFQWtlb1g0bVotVVdPMXlQNlZUV1d3ZTM5cmVTTm1iSDFFeWRXQ2N4dFFpLWpaNWlpdEx0ek1wd2JnazR5dGhjMk5CZUoydlBBWWZvY1ZNMzUtZ004LWoteG9lbmJrNmtiQdIB6wFBVV95cUxPcEFBNE1MbGt5Wm5lQWJnZkdNLUZsNmpfMzFvdG9wemFtLWFRZ3FZUjROb3JwZWh2UC12eDQ0enYyenJxSEs0em4tM00yYnNjNHhqWkRJWWlacTlESnBJWWxRR1ZyQWJ6d2dQMzg0NGFNcUhOU2ktV2lPZy1veGRzNkQ4ekFPRTRpTDFtRVc2M0dUdzQyVW5qbWhXUmZsR3l0OEdiSmg3ZktaRXBzaElqYlJaUXF0TFZwSGJYWkhFQ2xxLTZURDVpQXJQcmRHX0dCMDVwWGp1TjdDZ21vWGctTkMzNFloanVCWTNz?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T05:33:12+05:30",
+          "preview": "India ahead of China, US in global EV battery makers’ race, but there is a funding catch ET Auto"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "RT-9853cc039322f3c5",
+      "title": "Your day today, December 15, 2026: Aries may do well with a calm head, while a meaningful milestone could await Aquarius | Astrology",
+      "category": "Other Significant News",
+      "preview": "Your day today, December 15, 2026: Aries may do well with a calm head, while a meaningful milestone could await Aquarius | Astrology Hindustan Times",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T05:30:52+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "Hindustan Times",
+          "requested_source": "Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdFUzVXJvT3RfNUNPbUFyQURPdWljWDd5OGpSRjhHRkdqT2l2SUlYcVdURGxUdnRsd2Itd0xEZ0R2dl9TQ0dldHNOQktadXRUSlRlNTdjaG83aUlvNWlTZVN5T0NfTFVjMHpPV0x6VFJXMzNBWjZhSE1ISFRsUmQxVVNDRjRJV0k5aElFNDZkUmxCWGF3WE92SDNmZ3Y4QWd3a0tLQkdR0gGrAUFVX3lxTE5BSFNiTHdCdG56bnprMWd6Y05BZnRlUFhhdjdlTVpJNThDMUsyM3NhUlRqSGdZdHFOc2NWVmtVMEY5UUVaRW1IanhreHl1T2VNUW1VT0o3NzdHdXZ3aWRGSlQ5b0Z2UWktTkcyYl9iaWxoOTdVNV9kdEtyLVp2SnBrSFA1N2c3dWVsb3NFSkpFcmpfTTVqSWw3WFBRTl9Ld3ZVbWd4aEU0TGlrVQ?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T05:30:52+05:30",
+          "preview": "Your day today, December 15, 2026: Aries may do well with a calm head, while a meaningful milestone could await Aquarius | Astrology Hindustan Times"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "RT-18f94b67965bacc2",
+      "title": "'Trump, No One Can Save You..' Democrats Move To Block Presidential Self-Pardons With New Bill",
+      "category": "International Affairs & Diplomacy",
+      "preview": "'Trump, No One Can Save You..' Democrats Move To Block Presidential Self-Pardons With New Bill The Times of India",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T05:30:00+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "The Times of India",
+          "requested_source": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPeW5qZjFYdVNqSVNKd1F6c01HLVh1TEM0em1qWFV6OUJXNGd6LTVCY29PZWZMNG5tUFZ0aGxrRFQ2NmlRZXJmU0syV21temxNeHh2aTFuOHRVYmVZWEJSMm45NnBXNXN5SFIybFZWNzMzWU9ZTXQ2U3VRbDJsaUZWbXBJWHl4MVFYbVB3TjVjN0dvbElIbjdFemhxS21yQWUyUmYtSElQRXo1ODVVS19jck1PM0pjMWNqcHBDeXRZS3FWM3Z0eUFNQkQ5YVpFSkZ4dHpWUXpzYW9oc1paYU1HSVZXS1lvZ0J5REhMVlFtNE5qVFVqZ3Q5amRWNGVtQknSAYQCQVVfeXFMTU1Bd2lBenVvSjFLaEc4bzE1eV9yZ25uRUVqQmpjUi16am95T2lmUEVWTG9jZ2VUMmJFdUpPSG1DRGI3eGhWVnZUYk05ZW93ZmFSQmEzUnBxZkZUbHhRalVpSl9uWjlnZHpqM3pTcGNab1lVVXhMQ2Y5RzNiMS02OExsRHh0am9SZFMzUkdld08yYXNXajhZRzBDaXlqWXVRYkswRWlzbUJJLVhUSlczeFN1NmMxcEpsVmZxX3N1QkFKejZKdV8zai11SjNyRHhLZ3lBQlgwNlY2aWxIQjlfdzFhSDBzd1BndGpaTFNvWEVWbnRIYl9LNmVoTEpZMG1VdFZhOVM?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T05:30:00+05:30",
+          "preview": "'Trump, No One Can Save You..' Democrats Move To Block Presidential Self-Pardons With New Bill The Times of India"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "RT-de0d869f05d96250",
+      "title": "Commentary",
+      "category": "Other Significant News",
+      "preview": "Commentary Hindustan Times",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T05:26:07+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "Hindustan Times",
+          "requested_source": "Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTzdLR0FxbnZ6RkluUkRHREdnbnBTM3VXRXJTMXNfMjhVc3lWLUVoU3hlUjQ2ZlNNcGJuU3p6cXJocFB1MU43R29ZUndDMTNxMWlKSmRzSXhZd19ubGNTbXZ6bzZBX1ltQmJ1QXZaZWhqQzN2dVlrVnI0YXA2NEhSRXZ4eGl3LWxWY1U2QnF6VnpsMGRGclEtejB5aDZWMGVRLXlqQnZrdTh1dERpOS03dVBzRzVWczBnOGRwODByel9PTUpaRXBiazlGMDgtOXRRSmJ5U0x3R2swazZKR0VQT0M3Vlh3bmdDUU1QMnlEdw?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T05:26:07+05:30",
+          "preview": "Commentary Hindustan Times"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "RT-9998f7e1f20b9c10",
+      "title": "‘A new chapter’: PM Modi says India-US trade deal opens doors for farmers, MSMEs and start-ups",
+      "category": "Economy, Business & Financial Markets",
+      "preview": "‘A new chapter’: PM Modi says India-US trade deal opens doors for farmers, MSMEs and start-ups The Indian Express",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T05:26:05+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
       "sources": [
         {
           "publisher": "The Indian Express",
           "requested_source": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMXBIbGY5ZlQza0RQX2hZTThXR1F1YVlBaUlYV2VNbXFLSFNfTFh4cmlaUUNET0Z5YU5yNjdFdjV6SHN0LVNHZjJKQ2EwZFdjRlFaU3pJaEtmcWdhWEJiME1UbDh6b2M1MWJoWUZEVWg5UVE0MW11bXJsY2FTU0R0MGtHV0pXMWZpdS1oNzlGNEhocDlfNG5mYmpyMDBzZHhoRzVuT3hR0gGsAUFVX3lxTE9zX2J6eV9pMXpSMFFVYVRnYW5TRlA4SWJTdlNjMFBkVHJHa3Z0WXFrLVlFa0JVcFRSMDhmS3NOZW4zTTNpQUpqc1hCdlk3bHhscGNVODV5WTdMM3lISWR5X2ExdzRScUtwT3Y4RkNfODFyX0VxckV5djJieW1YV3hPc0pUR2tnT25uTjNRS3FFYVFxb1A2VUlZQVJfdER6MWk3TEJXdTB5Rk93Y1A?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUFJkRHBCUmZRQi1ra1dnYXI2aWwtSzZndVQzN2lrNUg1bzFDMl9WemFqY0JHR2lmbzBFSDhSNGxCc0pzQUVHV0FPTVVTaXVERUUzWnJMRVA3alNMMzFzckxPSGVKWUcxNkJsQmkzU245TUdsQzVDLUphSWlDcEVnRnZtU1BVWFU0UDU2UllReE1IMF9TNGdSVExTS0R0d1pMUHZ2THktOUhVWUhYT2Q5QjRYQkw4aVnSAb4BQVVfeXFMTlFJZWVRYmt0XzNZWjBWNGxXaGtEZXpoSHloc3V5bzh1bGNNT3ZSMHRTZ29ZazFJOUVuZXlJSm1kc2QydHhQNzM2Y2toVkRLMGpLbEZaQWF2VHRCT2RaWkE2WFM5RlVHUFJpb21ZdWFpZGZuZVdrcEd4RTN5U1kwQjNFaWdoME9uaDhVNnZUcFB1R2padUh6dG1XcUdJWHBYVXVTbERvWUtsNy1HbzhHMHRxTTUzS2gzcDRPOFRZQQ?oc=5",
           "link_type": "google_news_result",
           "published_date": "2026-12-15",
-          "published_at": "2026-12-15T04:28:03+05:30",
-          "preview": "India, US sign interim trade deal in Miami on the sidelines of G20 meet The Indian Express"
+          "published_at": "2026-12-15T05:26:05+05:30",
+          "preview": "‘A new chapter’: PM Modi says India-US trade deal opens doors for farmers, MSMEs and start-ups The Indian Express"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "RT-5adc1df4239f16e5",
+      "title": "3 Penny Stocks with Impressive Revenue Growth in Q2 FY27",
+      "category": "Economy, Business & Financial Markets",
+      "preview": "3 Penny Stocks with Impressive Revenue Growth in Q2 FY27 The Financial Express",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T05:25:00+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "The Financial Express",
+          "requested_source": "Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb2hseFpzS0dXVmF6OXY3LVNUb1RGSDhERmR4T2owVnl6b2hHNTluVXVZaVZzNS1xM3ItS0ZpVjBYR0MybFVVUTdBMDRtZjQxUzA4Vno1NUhON2lYUVB2RWJfbnpUaGZybEkzcGRzZGZMdkhrWlRGNjB3aWJvRHUxdzA2Z2VZdWI4ckhJdzl6NGtMdklRUmNFUmV0VXhSRUp3VkFTQXFveFlUcDRCdDBvUzIyUWpFVzctVF9vN9IBwwFBVV95cUxNV3VNSjdKUnVFVUZvLXRYck43WmpiR3BpNHRzRjREenp3Mm5VbS10QmdNaGFoRVo5Zzh5bjBUTVNyeWx5eUZKSVZMZndXbWg3VXZIbGMzam9XaUc1RTBFTk53SzEtMm9qNDRZWjlHNDNRSHE0Z3F1VTlLSHRaUXh6RkNnTjg0OTdPM0RLSXMzLTZqb2cyWG1vVEZtMVJodmU3cVJkVTg3cllGV3NRYzg5WWV4aVpyY2pPNWJXUGhvUldmMU0?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T05:25:00+05:30",
+          "preview": "3 Penny Stocks with Impressive Revenue Growth in Q2 FY27 The Financial Express"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "RT-27b3d5eddfbf0661",
+      "title": "Centre’s panel defers decision on airport upgrade in Jharkhand elephant reserve",
+      "category": "Other Significant News",
+      "preview": "Centre’s panel defers decision on airport upgrade in Jharkhand elephant reserve The Indian Express",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T05:20:04+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "The Indian Express",
+          "requested_source": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRm95VzZUOWdzaVhzNG14Z2o3T3IyT0dGb2Yya1gwX0xDSklUTzBGMU1vdkphX3ZHdF8weXZfZjBlWllma3RwLXFaXzl0bnEwM2hVTVJGOTViSkYwYnJKQzVKNFZjMkFRZXowallLNFhxeExpeWhmdXhhdGkxZ29ncHJJZGo1NDZ2QWxkc2tYZ3RSUE55c2w2bVdRQzXSAaMBQVVfeXFMTUdJSXZQTTZUMDh0SWxMM0NUdWRWeUkyWHk4akY1VDQ0dlltZXNadkR0WlBzbWVZTnM4N1ViaFF6TnpOUDEyRXNiZElERzVHZzhNSkI1bGh5Y3V0QjF2U3BOTWd5LXgtTTdVZEZlQ3NBWm5yenYzWFczT3VjN2R4aHR3LThuNF9YMF9kNU1TcUtvakdzajlFQlNhYmdWVXpHTFdtTQ?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T05:20:04+05:30",
+          "preview": "Centre’s panel defers decision on airport upgrade in Jharkhand elephant reserve The Indian Express"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "RT-38930b70032da869",
+      "title": "2 high dividend yield stocks for 2027. One has paid a dividend 95 quarters in a row",
+      "category": "Economy, Business & Financial Markets",
+      "preview": "2 high dividend yield stocks for 2027. One has paid a dividend 95 quarters in a row The Financial Express",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T05:20:00+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "The Financial Express",
+          "requested_source": "Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMURYeVZIYXEweVJJR0RNeUFVeThWVmRISS1CUTZxbExUQW8wM0d0T0ZlS1NhVzV1QlptV0gxY0tLWmVGWE5kZGF0a2RWMUdkb1BlSjZJb0VjUDZZUGRxV2R5YWNFbmszUXgyLUU5UFp6ei1RcGdGSS1fd0xzRms4ZVZZSjY4VF91ZEFjQ2VQNkdUemlFRkhlbTllMWh3Sk1hVnREcEVNbDBBM0F6RmZGaFVKbnkxUENqLXB1ZDBaU0F5dVpLeXFDZTZ3M2ZpaXVpYXZjY1JhWHFnb0tVc2Jv0gHmAUFVX3lxTE8zU1hzdHkxekZtdmNWTXBtaHRubUJuM1pzbVNfXy1KOWNoT1gwZ0lSd3dHNVlkS0ZnTkxXTnNJbXpOWlE2dWRNcjBtSVR0bGttNmM4T0xTa3ZXR21ueW9aTk5pUnFTNzcxYy1QejIyRDk1Q2hLNTdXWWp0Z2FWUjl0QjZtSlBOM0ZkVVJFRGlVWGQ2em1KTkRna1lNejVHWElYNUhYbUxLRU9fcGNGdVRYUDhvR3ZHbHhENGNlSXhoOXJDckk4QVg4ZXdMQXNfbTNSWE9JU3VWeXlnYmxfcW9MM1AxbVln?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T05:20:00+05:30",
+          "preview": "2 high dividend yield stocks for 2027. One has paid a dividend 95 quarters in a row The Financial Express"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "RT-139dff6eec2937a9",
+      "title": "CAG launches AI-Paras to reduce pension wait",
+      "category": "Other Significant News",
+      "preview": "CAG launches AI-Paras to reduce pension wait The Times of India",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T05:15:00+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "The Times of India",
+          "requested_source": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW9XMWp2NWlFNjBIcThnMElnN1o2UEs2VlM0QWV0eHZTdUhPdnZZRGY4TE1GdzlUUmQ4cjQ5MzZIaVAtTjREdXp0Z3Izd3ROamRXVzg2T2lLeXlOdlI0MjNlUGlHb3N5RjRDNXpMWS0tZHdvd01sa2JvLVh6QWJ5TWh5TlU3S0t6SkdKbmVSUTlFRzlZSEQzS3V2ZXJiVEw2Q2NUVnhmX1RfenlWQkc2ckRR0gG3AUFVX3lxTE16OWUzVTFnWWE5eWtxODdaM2pnMDBXWlEya3FYTm9FSHppYTQ0MnBqRkhTRHd2azZ3UkgteFpSVGpuTE5HWllJc2tjRVJwb25OZ1A0RmplZEx6N3BOREI0Y0NCdTh0Z1djOURyZDlHV0xOLUNsS0Z3aDFWaTIzTHJmaEppRkQ0SGthWlpaVk85dHZMRW80UVdGbjcwNE15QV9wZUt1cmxnQzF5NWVUaFFQeFdEWmdrUQ?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T05:15:00+05:30",
+          "preview": "CAG launches AI-Paras to reduce pension wait The Times of India"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "RT-8ae12fa725616c29",
+      "title": "This whisky maker doubled EBITDA margins. It’s investing Rs 1,600 cr to push them higher",
+      "category": "Other Significant News",
+      "preview": "This whisky maker doubled EBITDA margins. It’s investing Rs 1,600 cr to push them higher The Financial Express",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T05:15:00+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "The Financial Express",
+          "requested_source": "Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaXZCMVlpb0RZa0lrOEJfV3BaOWdsYWwyQ092Qm5ya2I2UDZTMnh1TXFxYUlES2ptUVdhaUFtSk1oVDdDSElEMUZENEt4TTBveTFldjB4bTNNUGt2cHlZRC02cmhaaEhGR0RhTEJTYUZRb0NLMVpQOWUyd2pzUVJsMkhqSlREMXBLU0JnaGdSQW1rSzlQeG5Eb2FGWmI5ajFmWDNKRTdhT0RYU21kWWl1RzV2LUttRkE2eXZxd0U1eWVkaUhsMG9MQk0wUVZaOVczT3lRMmJnRE95NkZJQnI1bDloTdIB6gFBVV95cUxNUmU0Z2FnVWdXQlY3d2xaWVhrYjFUZGphNWVvbTlPS2lkN3hIdHFITllERDl6d0xCcjJKempPd3U1cHVTZmdMcHdyUXZ4NTNrellIS0dNMzc2RUY1dFdSbkhiaERoRk42ZllrNk5fN29FNFZXakVpNnJQOWFadFM2aTFrVF9oemc3ZVdoTmVRaUFBMThaTmdvb3EzWTJaMFcxeGdrUEVmRWlfaXFYODNpeUU4cEp4Nms0NHVraUMtazFNOTJtWXFLT0FSWnhPbVotZFE1TUNXLXAwaXFaUEhqOF9OQXpLdEdFMkE?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T05:15:00+05:30",
+          "preview": "This whisky maker doubled EBITDA margins. It’s investing Rs 1,600 cr to push them higher The Financial Express"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "RT-fbbf5d608daf62b8",
+      "title": "2 cybersecurity stocks for a Rs 1.2 lakh cr market. One eyes quantum security for banks",
+      "category": "Economy, Business & Financial Markets",
+      "preview": "2 cybersecurity stocks for a Rs 1.2 lakh cr market. One eyes quantum security for banks The Financial Express",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T05:10:00+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "The Financial Express",
+          "requested_source": "Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRHRIcFBiMXM1eWpra2lRcVh1MXNob0Fvc2M5SlJqSjYxN1FrR1dVX1lqeEE3N081czdpZ2tPc2tLa1c5OGtDNFM5eTIxNGFrcmpHUjJKYnNDMlE4RTNYYm16b1ZIRzFLRnQ0UTZrRTJzMFUzZFJBNnctXzVMSEpCV1hUeWlUQlRObktHLXgwa0lSTXphYnMtSHgwckpwYldOb21FMDdlR3VZbTNGSlVzRk1QRmtESThXT2Y3X19SZ1BEc0VCTzJLRnVtRWZGdDNzVHMtaUxlTU1tSGtxNjFhZWlDdzXSAesBQVVfeXFMT01OZ01zc2hSd2cyT2pTVnVmY2htRE8yd1pGcU0wcVE4V1dkeENUZDFaU0FPa24xTENqWTNEejNweTQwLUQyN19uVWxtNU1QVGJkUllIWnliUVJweUhOdjdDWXVHblRSQy11el9jakIzTFkycEpuN0lKN2VBeGNVbW1Eb0ZmM2g4ZGdDQVdvYUJmZmpaU0RIZEdORnRZZG42Z2wwLTREcU9CckgyTDh0b1lwZVBBNk5EcXdOV1NadFR2RFhjaGxCRDJvdXB6dUhFM213VnRLaW1Zc01CektiRlh6aldkNWV0R2hIYw?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T05:10:00+05:30",
+          "preview": "2 cybersecurity stocks for a Rs 1.2 lakh cr market. One eyes quantum security for banks The Financial Express"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "RT-fe5a76289bd28633",
+      "title": "Buy a home at 25 or wait until 35? A lesson from Rinku Singh’s reported Rs 3.5 cr bungalow",
+      "category": "Other Significant News",
+      "preview": "Buy a home at 25 or wait until 35? A lesson from Rinku Singh’s reported Rs 3.5 cr bungalow The Financial Express",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T05:05:00+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "The Financial Express",
+          "requested_source": "Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ25TWWVKZURZLUtqMTc1WGs4NEJGVkp1MVFQX08wWWJaNWFJb1dzb3doeUZBSGdzLUZtc2RlRWhQN0UtaUU1YU1MX0ZabHMzY2xBeXRMZFU2OGJwTTJWVUNYdXhPVTFLVlJyZ09oalpXTzZ6SVVrd2dNU3g4NG5SM3hjVndQREtTTldSS2VxMFlfbGNjaURnUkJhbnc5SXFyV3R0Z0ZvOE9NQUs3dWs4OHRHQk1paklGTEp6UXFMMFJEU3ozNEhYenc2a1FMSnR4WWhJV2RaREJpcWlaX0HSAeQBQVVfeXFMT0R1SlBNaGVMTlZnOFFRQmxfVVRteVd5b3Q2dlpwRThIYi04TTlHMVdPdVJzYW1BbmljZUg5ak5RaDVsa0F4OE4tcmpsSGlfVW8xdTVpU3FrRFdZNTJPMEZtYlNjOVVoMXdHYWJpdkE0M0RDcV84Rno5WnZlZE9YVUV6Si1GRi05ZWoxbjdoRXlLRW93dzN4NE5zdWlybTBwN3ZqclpjdjdiS0pFc1p4T1BMRG11NjJnNHdoZWE5WGZCSjYyN1dueGM2ckVhLVMxUDhna1ZhVHRYT2gwRjVKS3BOTUly?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T05:05:00+05:30",
+          "preview": "Buy a home at 25 or wait until 35? A lesson from Rinku Singh’s reported Rs 3.5 cr bungalow The Financial Express"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "RT-46cf6838decca503",
+      "title": "Trump signs trade deal with India, says it is worth $500 billion",
+      "category": "Economy, Business & Financial Markets",
+      "preview": "Trump signs trade deal with India, says it is worth $500 billion Reuters",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T04:57:21+05:30",
+      "first_seen_at": "2026-12-15T00:03:53.866633+05:30",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "requested_source": "Independent cross-check sources",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T04:57:21+05:30",
+          "preview": "Trump signs trade deal with India, says it is worth $500 billion Reuters"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "RT-259d269430e1ff5c",
+      "title": "Two held for burglaries in Bicholim",
+      "category": "Other Significant News",
+      "preview": "Two held for burglaries in Bicholim The Times of India",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T04:42:00+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "The Times of India",
+          "requested_source": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORW9aLXNQQ0RsU0k3dFZFc0dQSnFaVU16MEcxRlpvMWhoYVEzVTlvS1VqcGtvdWZRTnd6bTIxVE9iYjBrZW50dDBtV09fS3o3YmdHNTFnTUcxTFRQQTRnWFBBVjl6TVFadzhMMUpPZ0FqX2VQY0dDcHAwbjY0ZWh1R3hvT2xJSFhiSTBDOEl4YlhBMk5EV3NUdVFkanNZR2tOUTlIY3ZRbmpXUdIBrwFBVV95cUxOX005ZkNkbmlxUnljMUJlUGdvaDBMUmFnQXZtUzFLVExsSGZ6R09XS1E3dU41RjY0LV9mZTFhdWNiZEVVakFYREVJTEEzaTF5YmtyZ3ZpeVBMYmh0VmNINGVpaEVlOUNPeEJudHFIMzBINFY5WmtESm5CWUVLb2dLVENqR3kxT1htQW4wWUlSVUEwT0pJb2QyN3lpMFZtMXZ2cERPODJXdFhPaEF5QUUw?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T04:42:00+05:30",
+          "preview": "Two held for burglaries in Bicholim The Times of India"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "RT-f9f9ed8e82d18a2b",
+      "title": "Gauri Khan’s TORII drops legal fight against FDA, now wants to approach Mundhe",
+      "category": "Other Significant News",
+      "preview": "Gauri Khan’s TORII drops legal fight against FDA, now wants to approach Mundhe The Indian Express",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T04:37:00+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "The Indian Express",
+          "requested_source": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVTdfVkVtYTJ1blQ5RjJsYTJEd2s3dHBuNVlLYjhsbGtwSGtXOGQ1ZFdtd25DZFV1eE1LdmFSSDlXdVB4c1FFblFQTzZOMEF1WHl0WFhjQ0pXNV80QXFjYkxTT1ZhSkxxRWctRHNpY1RkTUlOczVXbEZ0cF9tOUlmNnExazl3bS1UcXZKOWZCYTl0cUxrSW1wZnJJVlQ1TFVHdXFkRTFjX1M4RkpBdklPVzdKbU5fVTdHTjU5ckhuQ3N4Q3RoZ1A00gHOAUFVX3lxTE5OMHhJbTFiTjBFYUVEeFJadkFnTXlkdTlhSmpxMWJ1MlduTzY1cHNJY1c4RFE4c2NkZGhLemlfRV9BbGdrNnhWYzVSSTFDMGFzNHFVbGxvOTU4SmMwNXg5UG9VWlB0eUp0RE45NUVOZlZHUlkxNXR3NzN4RWtBc3Nna1dnQ2lQTF9fVHVpcDZVdndRa3pYbjlvUm9oSmhnazZRUHljWVZBcldTZFplcW9EM2N2b01HdVVCTUFUcUtSdkd0REVPUlRaSkRSeU5R?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T04:37:00+05:30",
+          "preview": "Gauri Khan’s TORII drops legal fight against FDA, now wants to approach Mundhe The Indian Express"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "RT-38c7c1c863b614b4",
+      "title": "Three weather stations in Keralam record highest Dec temperature",
+      "category": "Climate, Environment & Agriculture",
+      "preview": "Three weather stations in Keralam record highest Dec temperature The Times of India",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T04:24:00+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "The Times of India",
+          "requested_source": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaGpvclNQOVlick1RSEhJeU5TbHBXVl81bURrM1htS2FPZlo5SWhjdnh0enl0RXpwY1BrQXhVSHV6ZU1VMlA0TE5rWERkWnVTa0FmYjUtLVZnSGdUZjR2b0YzX3NzWHVkbVFsUTF1Rm1pbnhqLTNIdWFBcmFHZmgwMl9pU0stRGhEMEswZTRrb3Z4NUxnT2RXWkY1Ui0wbDlrbWNnaUFPZzJ4enZfMVgtamVfeGlkOHdCamVOOXpoS2d2cVF2VkZhbzE4azhnT2NUWFNN0gHYAUFVX3lxTE84a3pGZWJtc25YVUFMY0E4TXJIWDh0LWY3cWJuUUhYc1RxVDFadHNQZHhWWTB3VWhpbEFRTVBicGFucnU4SkNGT2hRaHhuS1ZMOGRCeTVvTk14XzhjN2lVeWZXeG52bjhXQXdjNXItZzdyVmJUQVJ3aEV2TXBtQkFkOW5SaHZDN0VlcWRPZFRNQWJsYVdxYV95dlNQVWRkcnp5VXpjdTF6TjdqRUVNNUJwRERLamxiZUdzdE12RUlZVXVBdFZuVkF3UGYzZGlpeWtJczhhc2o2Sg?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T04:24:00+05:30",
+          "preview": "Three weather stations in Keralam record highest Dec temperature The Times of India"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "RT-adbc9ef478c1061c",
+      "title": "CREDAI Nashik to host 5-day property exhibition",
+      "category": "Other Significant News",
+      "preview": "CREDAI Nashik to host 5-day property exhibition The Times of India",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T04:23:00+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "The Times of India",
+          "requested_source": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRldMbktsYlA0Slg2NDBuWl94UE5VNXBVdy1HeFkyT3NueUFHaXZlbHVEcmwtSXVhRTEwb1llS0pjVGtKdmFLT0dzWUphY0FrdHcwSXI2RW1HOE9BSEVmcEdVbk50Z1ZQWm9EY0tPakpoZ0tFbW56X3VONUV0LTZxS0Y0OUEzSWdtUVZ1dGZ0VURpSXJtTnQ3ZzZFNHRKNTFnak9XUFNPRnRtS2JzY205X2hKeXlkWXE4dFhlR3BR0gHDAUFVX3lxTE8yX1otMk1VV2tSZlVXb1J5VEF2WmlZNkJlZ0VXOTFTSHhGZ1lkQ3lIX2ZzREU2aVdwejVnUWxtS1N3cEhTWUN4REFNOGJHSk5fWFJzaGM0TFY0WjZaT08wSlpDcHpjUlZDcVp4X2kyOFRHdktkdnlXUU9YeFdLdWZEaEc2MWJRZWxLbHJkM3YwbWFqWkIwSFp1al8yX0YzbEN2U2djeFN5VjJFUmNUMFpiN3VURWlkUHJFNmZBWmdGY0gzcw?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T04:23:00+05:30",
+          "preview": "CREDAI Nashik to host 5-day property exhibition The Times of India"
         }
       ],
       "source_count": 1
@@ -86,6 +485,27 @@
           "published_date": "2026-12-15",
           "published_at": "2026-12-15T04:13:06+05:30",
           "preview": "Trump White House plots to run out clock on Democratic investigations, sources say Reuters"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "RT-7698e115ad5884c0",
+      "title": "Modi & Merz eye deeper ties with India-EU FTA implementation",
+      "category": "India, Politics & Public Policy",
+      "preview": "Modi & Merz eye deeper ties with India-EU FTA implementation The Times of India",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T04:13:00+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "The Times of India",
+          "requested_source": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNFlVNXlUVHhjSXZQNmdSVWZCRE5FVWZra2g2Z1cxRndxblozRDJhSlJuWTFOSGIwRkxDZkNzTkpjSzBRRlNjWDQweWJEcF9QNEpNRmttbDBJRWM3WFJWSTlfblhtSEpJaWVrZzRZMXVVbkdPeU1ickgxcV9UYkVLX3VLdTloQUpoQXNVSzlUejF3eDI0R3djOUJJOTNQVF9wYmllcUt6TDJobksxZTJ1aXpZcVVBOWozdktodDVxQWpTSi1h0gHKAUFVX3lxTE1MZDhoREVTT2N4NDRBaGIzc2RqVUhBMTBCcXI5Z0FabkFMV0Y2V1plcV9BOVZvZ3F1cFNzZGY5b1U0RmpyZFgwQ3owZzRaSVduWklUNXpnU3lqY2pKUzZVWVlvaUUtNHB1UXpRanVzWVY3UHFnQ2tibmNmaTBwcGUwaklMNFM4dDZEYVR2QnFIZVlzVEhlSGVZR0wzQ1E4MDRTUlR1TlV4WU5RVExGR0cxaXF6a01nTDFlMVZ6Q0owSzY3Q2FzV1Z3alE?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T04:13:00+05:30",
+          "preview": "Modi & Merz eye deeper ties with India-EU FTA implementation The Times of India"
         }
       ],
       "source_count": 1
@@ -196,6 +616,48 @@
       "source_count": 1
     },
     {
+      "id": "RT-c625d69b90a711b7",
+      "title": "Breaking through hard rock to cultivate a variety of mangoes",
+      "category": "Other Significant News",
+      "preview": "Breaking through hard rock to cultivate a variety of mangoes The Times of India",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T03:52:00+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "The Times of India",
+          "requested_source": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPelVHOEpVQ0ZDX2sxOU5CeWJUZW1NeENIQ0JGQmdNRDBCOVB0SWdVZWZ4ejhNUTBPU242Tzc2UklZdmhGSTRJUlhhU1FjNndCUER0M285ekJnSGk2bEVJNjR0SkV2TnlBU3ViOFEwWllabVlyU2F4MEFfNDZKSWVDN0VoSk1Bd3NwYXNuNFRwS0xhaDFIcE9sWmVKZ1Q4VDBGdnZKeGt2TkVSaXFzaFlyN1R6X19vYVd5Sno1VzRON3pNc1JDSGFTMnUwMNIB0AFBVV95cUxQOFJkd2x6WEwzMEdobDVHY29hRHhsUDFlcmZ5Vkd4MjBXZzY2MkU1M3paSW5na1QwVUpYbUNPdzN5MVI4RVIyTS02WGd6V2t3b1A1aTFteS1kUXlseFBJVW95bVZveVRvM3B1WmktbFVTclNJbjlUMW1CY3NDcmhQdGlZTnR3b3BNMWVGODRIcm9yWmpULXFqaUREUjNaREVpYURQNWt5ODFVOUVEVVVLSmpyRE5pdUpJS0ZDZ21kWURnRDk3LUN4c05NRkhRclow?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T03:52:00+05:30",
+          "preview": "Breaking through hard rock to cultivate a variety of mangoes The Times of India"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "RT-2921f2b28aa6170c",
+      "title": "Cops blame EM Bypass surface after mishap death",
+      "category": "Other Significant News",
+      "preview": "Cops blame EM Bypass surface after mishap death The Times of India",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T03:50:00+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "The Times of India",
+          "requested_source": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWEtqTE9jdFF2TnFoWnZPVjZtbGFZRC0xbWJ1RHo1Vml2SVhESXdJbzA5Q3FrdXJYamdHbm1DZ2VSVm5ncWdlXzMzX3kzbWFybHBhdWJoVnRaRE12SHNrTHFTem5xRmN5d0tYczJiZnFjWnI0MVE5Nks0VWEtUlhGV1BVVzc1aW1aNUNaQkVmejBWalhydFNlZUtmMElzYmNGdGNYaHJGOEgtYjQ3dkJoU2g0czNfc1BYMmJtN0tQd9IBxAFBVV95cUxONHhHV21NQ0tLdnNuNHdqTzJobUdYX21RNFg5TzByaThCdGMwSVE5dThaaWpWY2hqZVpHV0lTU3d5UUE3ZHB3eUtDeUVnTEJKMGJhdV9jQWZJX25tMFRjNkZHUmxPWWVIRTY2QmgxTm9leFFGWmZTeDhwNlctLURBNUV5bGxnX1Z1ZElUblFVZDlaNWdvNE0xY3B2N2ptSUxsNnQzUWdEYmVsbUI1QkR0MktvNHU0NUFqTjhmTEhsYXNQUzIx?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T03:50:00+05:30",
+          "preview": "Cops blame EM Bypass surface after mishap death The Times of India"
+        }
+      ],
+      "source_count": 1
+    },
+    {
       "id": "RT-7bce42d87590bf70",
       "title": "Trump's Awkward Camera Smile Goes VIRAL As Erdogan's G20 Expression Sparks A Fresh 'DIAPER' Storm",
       "category": "International Affairs & Diplomacy",
@@ -212,27 +674,6 @@
           "published_date": "2026-12-15",
           "published_at": "2026-12-15T03:45:00+05:30",
           "preview": "Trump's Awkward Camera Smile Goes VIRAL As Erdogan's G20 Expression Sparks A Fresh 'DIAPER' Storm The Times of India"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-3de04606ba0779ea",
-      "title": "Wall Street indexes fall 1% as AI concerns persist",
-      "category": "Technology, Science & AI",
-      "preview": "Wall Street indexes fall 1% as AI concerns persist Reuters",
-      "published_date": "2026-12-15",
-      "published_at": "2026-12-15T03:45:00+05:30",
-      "first_seen_at": "2026-12-14T20:59:06.811689+05:30",
-      "sources": [
-        {
-          "publisher": "Reuters",
-          "requested_source": "Independent cross-check sources",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-15",
-          "published_at": "2026-12-15T03:45:00+05:30",
-          "preview": "Wall Street indexes fall 1% as AI concerns persist Reuters"
         }
       ],
       "source_count": 1
@@ -301,22 +742,43 @@
       "source_count": 1
     },
     {
-      "id": "RT-46cf6838decca503",
-      "title": "Trump says he will sign trade deal with India after months of negotiations",
-      "category": "Economy, Business & Financial Markets",
-      "preview": "Trump says he will sign trade deal with India after months of negotiations Reuters",
+      "id": "RT-9555d177762efc4d",
+      "title": "17 road, drainage works being executed across Madurai, surrounding districts",
+      "category": "Other Significant News",
+      "preview": "17 road, drainage works being executed across Madurai, surrounding districts The Times of India",
       "published_date": "2026-12-15",
-      "published_at": "2026-12-15T03:33:43+05:30",
-      "first_seen_at": "2026-12-15T00:03:53.866633+05:30",
+      "published_at": "2026-12-15T03:34:00+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
       "sources": [
         {
-          "publisher": "Reuters",
-          "requested_source": "Independent cross-check sources",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
+          "publisher": "The Times of India",
+          "requested_source": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTUJybzlzbHpiZDFjRTc2dlA0Ml9oWFJOd0NtSDJxOVE5czhFY1h2eWx6ejZxZkx6Yl9obTMwMTVhZThVLTF1R3YtTWRlU0VwZGFmUXg1SFZfVmw4M2Jla0stUWNUZHBHRVJPN2x5cXREUVFBMU5qUGJiLUhVR2oxWHRWRGs1UklQNkQ1XzZrY1cta0hFbGpHMmx6YWFPNG1HOHZacG9hdEN3MnBneEJJSDBtZE1PcUZIZXhkVkM2NS02Wll1NmNTZ0tKV3B3RzJLUDU3TXdtZ2c3YUdyXzUyT0R3c9IB6AFBVV95cUxNVmMwakE1UW5JekxqWTZCT3lPVzlXT0l2NHlDMDVwQ2tsMmlvNjRfQ050NkNvdVpYVGJUb3JrU2wyS0otdGctUWZZRF8zdGh5VnU1aVNCUEVObi1Xa3pybk5QQXRwT0lWNzJ5amxPaklaZl9CbWE5U3p2aVJROTJXSENJWElkZkU5dDlVeWtlLW5LMmJMSnROS2pkYkVsUkZNWHFaaUFQaWprZS1tQVVzUklYV18xLW9Talk0NFFpZzJjcmFxeDAwQ1ZFQWRZR0JCc3lQVmIzWTNKWGE5ejlNb1FLdVNQVFVO?oc=5",
           "link_type": "google_news_result",
           "published_date": "2026-12-15",
-          "published_at": "2026-12-15T03:33:43+05:30",
-          "preview": "Trump says he will sign trade deal with India after months of negotiations Reuters"
+          "published_at": "2026-12-15T03:34:00+05:30",
+          "preview": "17 road, drainage works being executed across Madurai, surrounding districts The Times of India"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "RT-b853cb6872bafa06",
+      "title": "Agniveer recruitment rally in Gaya from Feb 20; preparations reviewed",
+      "category": "Other Significant News",
+      "preview": "Agniveer recruitment rally in Gaya from Feb 20; preparations reviewed The Times of India",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T03:33:00+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "The Times of India",
+          "requested_source": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQY2hrZ1N3Y0FYb3NJMlFNMGRRdDNnYzJFQWFuYU9sOFhvOHZKSzlmal9uZGJTYWE3VF9BY0JFM3RMVC1LRkxFYTdCUmFhSkFQU1dtWUNoSmpkZmFmQUVTTUthdzlmLW1YMnctWGtoNVBBeXgzOWZ4OVg4RTgwWmVRQzFrUjh5aVozSWoyUE5Rejl3YWkzckNiQ2QzYnZEaEhaTVBJQ1hOaWFnUlg5UTFFZXVHTkN2cUJDYzFPVWNKRi1LNDJoZzJab2ktRG9odzBlR0lZbTNoZ2PSAd4BQVVfeXFMTVU4dTNTNWhzVFUza0NpbWZoOWszV09Da25sTXEtWFhnVGNobnAyb0xWNnJQOW9hX0ZKaHNISGxCVExWSmdGdUFfQ1VQUXdNV1lXNXExcDA5d2xBc3c4SHdCLTZCcmRuQWlta0xLQWR4Z0hTS2xTNC0zd0hqaG1tZ0hITWpzWjVubDFvMk55UzdlQ3ZkQ2IyamxFRExOVUpMRDNhdVpESEV6MFZqUWdWV0FVamtmOFJ4dE05cmFZOGJUUm5NZjlDai1IQmpKVFBSbXVNcWNRTzZaZGc2SDd3?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T03:33:00+05:30",
+          "preview": "Agniveer recruitment rally in Gaya from Feb 20; preparations reviewed The Times of India"
         }
       ],
       "source_count": 1
@@ -364,6 +826,69 @@
       "source_count": 1
     },
     {
+      "id": "RT-2181195ae39d140f",
+      "title": "India, US sign interim trade deal in Miami on the sidelines of G20 meet",
+      "category": "Economy, Business & Financial Markets",
+      "preview": "India, US sign interim trade deal in Miami on the sidelines of G20 meet The Indian Express",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T03:17:10+05:30",
+      "first_seen_at": "2026-12-15T05:13:45.564421+05:30",
+      "sources": [
+        {
+          "publisher": "The Indian Express",
+          "requested_source": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMXBIbGY5ZlQza0RQX2hZTThXR1F1YVlBaUlYV2VNbXFLSFNfTFh4cmlaUUNET0Z5YU5yNjdFdjV6SHN0LVNHZjJKQ2EwZFdjRlFaU3pJaEtmcWdhWEJiME1UbDh6b2M1MWJoWUZEVWg5UVE0MW11bXJsY2FTU0R0MGtHV0pXMWZpdS1oNzlGNEhocDlfNG5mYmpyMDBzZHhoRzVuT3hR0gGsAUFVX3lxTE9zX2J6eV9pMXpSMFFVYVRnYW5TRlA4SWJTdlNjMFBkVHJHa3Z0WXFrLVlFa0JVcFRSMDhmS3NOZW4zTTNpQUpqc1hCdlk3bHhscGNVODV5WTdMM3lISWR5X2ExdzRScUtwT3Y4RkNfODFyX0VxckV5djJieW1YV3hPc0pUR2tnT25uTjNRS3FFYVFxb1A2VUlZQVJfdER6MWk3TEJXdTB5Rk93Y1A?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T03:17:10+05:30",
+          "preview": "India, US sign interim trade deal in Miami on the sidelines of G20 meet The Indian Express"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "RT-169fec8788ab3d11",
+      "title": "3 church buildings closed in Mizoram over internal feud",
+      "category": "Other Significant News",
+      "preview": "3 church buildings closed in Mizoram over internal feud The Times of India",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T03:16:00+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "The Times of India",
+          "requested_source": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbElVWnM5Q3BYSHNWNTd3OUZrdVh6T05OM1RRV1E2Y2p2QmVGYkNkQ2xocEp2VHFQSjBvY21NTW9WcnVVS1V4X0JXQWlaNlM5aFJiLUFmOHo5ajE2VnNaT3h0a3VGRWFJem9RejcxUHg3Yzg1c3QtQnIxaExtTmQzWGxUaDVQVlgtZmU2dmNtMEFaUzhpVFJ3TXBoeWRjaExySjJKOFU1ZHZnY3RJQTFzdlFkbzY5bHdpcDh2ZEFiWkd1Rmx2Q21tWldPNNIB0AFBVV95cUxNUFdGUUZJd3RtemFOVlE3S1hpYTRUN1NLSTNhWmREQ2NkcERqek5qRkxTNFpWbldLOW1yZG9QRFRHZ25FdXFvNXdKM2xHVW5tQjdSalZHNmVDdjlmS0t0MUZEeFRjcEZFX19MZHUxbGdMQ2t0bUdvd21jeGE2TndNdmNGQWQ2TmtPS3gtWW1Ud3NPUktWUEVOcUNId2pScmJuTm4wdEUzSktFNVBmMFpZbE5mYndVWGtjODJwZlc3cnpfSUtpY3ptWkt4MVJCZkll?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T03:16:00+05:30",
+          "preview": "3 church buildings closed in Mizoram over internal feud The Times of India"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "RT-2640c96d6a106794",
+      "title": "Warjri clan felicitates achievers at annual assembly",
+      "category": "International Affairs & Diplomacy",
+      "preview": "Warjri clan felicitates achievers at annual assembly The Times of India",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T03:16:00+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "The Times of India",
+          "requested_source": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZl91YjZESFFXN0oyZXZlYUF0M3FObnkzWF9vU09sOERHajRUZEY5NWtlOFRWbTZHa2tzYTJTSWFteVg0Rzk3Z0F3cEREZzJBTzFHQzFvdGEySnVnb1dTbHBVem5oREN5R0hPZEtDS1J2bUVhMDYzcFpSMkEyM0dRUmtmblV0ckY2UEFrMkpGM3kyZmFkaHc0TnRmWXRDdWpUaUl4d0hSbzh1emV3c0tkcnFtSGVwLWc0UEh4RmQwbldpUmQ5UWNR0gHMAUFVX3lxTFBxNjRrYTlCTEZOQ3RqWk5xZ0FQSF9IZmJkWW1XT1BWa3puRVJlYXFDNDRacC1qZDBiRXNXTG56S2FzUUduekdNTE0tM2hNMklJWkExYWhRS2ZNdFJzRTFOdHNjYUtISmI5UWJyU0xoWmE2VnlGZWRqVWt1WFN3M3J0SkVrY1I5SnFEZzlrRmRmRDdTMFEwbkQxT3VGQmlEZy11UmJ5M1ZlV0l2ci1zc2R2X1RCc1Rfc3dMVmdEYTBkWHdPa2Jqbkw3NVZkXw?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T03:16:00+05:30",
+          "preview": "Warjri clan felicitates achievers at annual assembly The Times of India"
+        }
+      ],
+      "source_count": 1
+    },
+    {
       "id": "RT-aca77a24c1d85788",
       "title": "'Great Entertainment': Trump Talks Up His Own Private Club In Front Of World Leaders At G20| WATCH",
       "category": "International Affairs & Diplomacy",
@@ -380,6 +905,27 @@
           "published_date": "2026-12-15",
           "published_at": "2026-12-15T02:58:01+05:30",
           "preview": "'Great Entertainment': Trump Talks Up His Own Private Club In Front Of World Leaders At G20| WATCH The Times of India"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "RT-fe7c28c6fca80656",
+      "title": "Apollo Hospitals buys land in Coimbatore for ₹172 cr",
+      "category": "Health",
+      "preview": "Apollo Hospitals buys land in Coimbatore for ₹172 cr The Times of India",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T02:56:00+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "The Times of India",
+          "requested_source": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVHJZbFNiNDNhbExOZm9sQ1FXTWdOVHlJVVpySkdoMF94cVFYbWd1UHczSGJtSE5OMWZPM1NGaU9udFMwWmt3VkdOcHhOel9EdWdmWkRfLWdtd2VnYXVHYVJNSzFXSGhrV1dFUVh3SjNxVU9JdUNXYmRWOHkxSVZPd0czb0NEeVRoTF9nQ3VMWnNmcmtkVWRPVXdPaFVXT0Z6VzZFcE5HRUFBLTRDVEhFeDk2b0J3ZDluWkQxdnpMWDRlczlh0gHKAUFVX3lxTFBTeDgwSzFNejh1eTI2c1c1ck1EX0t1WV9QbkQ2dlEyZGlNSEdpRS0ycVdKdjZldU5weWNSLTF0dEl4bkkyZ25IRzN6Z1pYMnh0UUtVdm9fb0hwYkdKR1F3SFJ4UFFqWi1reWJkdm1PUkR5bkRtR2RrUmVKR09UU3ZSZmlnNV9Fc0VQLW5RNDdkZVRFeTBaSjF0SlZhcW5ldllzb0ZCR19Vcm5BWlpza1MwS1lycTlLUXNGeGtFLVV4VU5OQU5KM1FySXc?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T02:56:00+05:30",
+          "preview": "Apollo Hospitals buys land in Coimbatore for ₹172 cr The Times of India"
         }
       ],
       "source_count": 1
@@ -469,27 +1015,6 @@
       "source_count": 1
     },
     {
-      "id": "RT-88d42389ccd228f5",
-      "title": "India ahead of China, US in global EV battery makers’ race, but there is a funding catch",
-      "category": "International Affairs & Diplomacy",
-      "preview": "India ahead of China, US in global EV battery makers’ race, but there is a funding catch ET Auto",
-      "published_date": "2026-12-15",
-      "published_at": "2026-12-15T02:39:03+05:30",
-      "first_seen_at": "2026-12-14T20:59:06.811689+05:30",
-      "sources": [
-        {
-          "publisher": "ET Auto",
-          "requested_source": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUnRtZmRaRUtidEVveW5nQW1Ec2RsZG8wRjkwazFtNTFmb3VWa3FvX0NxMTBGNEVEc2ZpZnF4TE5LWEo0TXNjXzJzamV6ejMtOFhJTmh3aERNQW5yRGRmR0pBb2J1UkQzSVQ2aHpOWFhOOVdhbVZSamFRcFg2QWdVRlZXQklFQWtlb1g0bVotVVdPMXlQNlZUV1d3ZTM5cmVTTm1iSDFFeWRXQ2N4dFFpLWpaNWlpdEx0ek1wd2JnazR5dGhjMk5CZUoydlBBWWZvY1ZNMzUtZ004LWoteG9lbmJrNmtiQdIB6wFBVV95cUxPcEFBNE1MbGt5Wm5lQWJnZkdNLUZsNmpfMzFvdG9wemFtLWFRZ3FZUjROb3JwZWh2UC12eDQ0enYyenJxSEs0em4tM00yYnNjNHhqWkRJWWlacTlESnBJWWxRR1ZyQWJ6d2dQMzg0NGFNcUhOU2ktV2lPZy1veGRzNkQ4ekFPRTRpTDFtRVc2M0dUdzQyVW5qbWhXUmZsR3l0OEdiSmg3ZktaRXBzaElqYlJaUXF0TFZwSGJYWkhFQ2xxLTZURDVpQXJQcmRHX0dCMDVwWGp1TjdDZ21vWGctTkMzNFloanVCWTNz?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-15",
-          "published_at": "2026-12-15T02:39:03+05:30",
-          "preview": "India ahead of China, US in global EV battery makers’ race, but there is a funding catch ET Auto"
-        }
-      ],
-      "source_count": 1
-    },
-    {
       "id": "RT-1fb0930cc7f387ef",
       "title": "Fire at Dhubri market causes Rs 1cr loss",
       "category": "Economy, Business & Financial Markets",
@@ -532,6 +1057,27 @@
       "source_count": 1
     },
     {
+      "id": "RT-c6af60342ab0a917",
+      "title": "Two vehicles impounded for illegal waste dumping at MC site",
+      "category": "Other Significant News",
+      "preview": "Two vehicles impounded for illegal waste dumping at MC site The Times of India",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T02:36:00+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "The Times of India",
+          "requested_source": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRm15eG9oM0t4T3k2OVFnM2tvUkRQOHlSZFVieUlRQjc4NWctTUJQU2NfYWgxOGNpTll0UUZEOTlQR3p4eEJCOW9DODN2Z1FOZ2xHT2dYWTMtdjJ1SWZsUHZtZ2c1bFdnckx5TE1GaFBQRzJfcHhzU2RkSGlZSUpXV0Q0SzM2TlZEZ0d5QUw0MER0R0tISnJ0SE8yYlBRMl9DTEd4SDZPeXlMS0ZYc1hXbnhmN2ZSd1BEanEyQlpMZUdYTVdkRU1qT0xTbmxPaS030gHWAUFVX3lxTE9JWWo5SXdpSF9TSTFjUXk4eHNWVmlEdjlYYTZRUEJRRUlTYzRxbHBTTkhqLUhZX0lpRGJGYlBycWdCREgzQ0RfZDRBOVNOTml0cVhTY1ZmcTNzSk55ekp4UWhzdVZMVmZUZDRMT25EVFpDVXowOGhQQWJXTWc2TWkxZ3Vtd2l4NEFnUzc0Y2EyZWRzdURYR0dSVEhkdXR3OWl2UFpPbHNDX08tZzNyMmRGZnEtMHVUdEJreC1oYTQ3MFZaWEFXZmZ6RGJzMVJLdHlSNlkwbnc?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T02:36:00+05:30",
+          "preview": "Two vehicles impounded for illegal waste dumping at MC site The Times of India"
+        }
+      ],
+      "source_count": 1
+    },
+    {
       "id": "RT-937c436ee4388dd3",
       "title": "Trump explores oil sales to China in potential policy shift after two-year halt | Hindustan Times",
       "category": "International Affairs & Diplomacy",
@@ -548,6 +1094,69 @@
           "published_date": "2026-12-15",
           "published_at": "2026-12-15T02:32:21+05:30",
           "preview": "Trump explores oil sales to China in potential policy shift after two-year halt | Hindustan Times Hindustan Times"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "RT-11e6793f39bb2b9b",
+      "title": "Wildlife experts moved 100 endangered Laysan finches to a new island in 2025; sightings of young birds in",
+      "category": "Climate, Environment & Agriculture",
+      "preview": "Wildlife experts moved 100 endangered Laysan finches to a new island in 2025; sightings of young birds in The Times of India",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T02:30:00+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "The Times of India",
+          "requested_source": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPMkgwUkxDQ1V0UlpJR0dUX290Qi1qc1RNa1pkTWtzNDctNXZFZ21ZUXZkV1E0cjBpVHFkX3lDY290aXFEUUZ4QU5uZVhhMDhDSGJlcTVrQTFjWHYta3IxT2otSTFmWTlsLXhtN0ZaTnEwS0ZtTTBORHhEM2xoSlZUMGJzbW9JSTBPb0c0VzZDT0hzdDFfcHA0VTQzV08zelhGWXVEQ05Xb3lYMTd2ckJFX0d1ai1QMUNMbHNmRm5oQm11bnVod1lFaXRuLVdwOENHenN2NXNGbVZkQmxqcVZNODROcmZwODJnMkZTSFliSWZtdEZBX3pTeVRjM0pNZHJzc1oyUVpaQUdvZzhXYmpMQ2lLMzBZY0Qyb3FwbmRTb3pnZjJkdGxTODFGRlpraVY4NHpQZ3hVTkp3UjM0ZHlETW05MXNUbVhhZDh5cFh4SXrSAdYCQVVfeXFMUGRYX200dHktLTAtMldFb1hVeE5YWWhpbjZsdHkwWnRlUjlmUkZrT1RwSGwxbmFrR2U2LXRMUVk3Y0lhVm5lMjJSQXNLRTh2NndrTlVFb0dVT0dKQ2JfaXhDY00tdWlrV2RxR2hFQnhFbzhMZ2JfQkRpaGgyRlRmX2MxcXVIVXF2Y09tSm9jR3hIUW82eEZla1dvXzd6T19YekFwOXVsMk5IZ0lseF9xYlNlb0FrVDUycjAtaUtKTC00ekZDd293RWVmS2dWMDEzREtGNDlFa0N5U3FPaHBpeTlwNDlYaUJBQ0tjdURVYlZhUW1xT0JSWXZ0LUV1ZTZUR0ZYeEgwRzZzcnd3TVJIa0g1WkxjNVljVDNMSHVjYVpUbjNKRWlQcjhRcXA0eU14ZEl1UDFoZnhIV01WdkQxY2hHZko2Y3FxT0hIdVZ4YUpxbHV5UUlR?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T02:30:00+05:30",
+          "preview": "Wildlife experts moved 100 endangered Laysan finches to a new island in 2025; sightings of young birds in The Times of India"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "RT-6fd770f1a231cdcb",
+      "title": "Dasra Healthcare Share Price",
+      "category": "Health",
+      "preview": "Dasra Healthcare Share Price www.financialexpress.com",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T02:28:35+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "www.financialexpress.com",
+          "requested_source": "Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4XzM3WnlsR2lhM1BVdVVIaVFnYUhJWnVlbkxiYmhabF9CekVfeHpiY0Q3OHdPbElnd0N3d1dQX3ozb0VuU3JqdGctX3FVel9Zc0tTbC05cHkyb2NQb3hXeW9rd0QxNnItSkx5TmlNTHJ2M1I2cm00a2ppUER3UQ?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T02:28:35+05:30",
+          "preview": "Dasra Healthcare Share Price www.financialexpress.com"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "RT-4939e737575dbfa6",
+      "title": "Alps Digital Devices Share Price",
+      "category": "Technology, Science & AI",
+      "preview": "Alps Digital Devices Share Price www.financialexpress.com",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T02:28:35+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "www.financialexpress.com",
+          "requested_source": "Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONUxvUGYtRjFHQjM0WC1hZlBaM0kzUFBxb3lUeWtuMmNKVkFXNzZUTFFWZXRYZGpwRnRIc000OE5DTzFSUTh5elVnczdzMWZJYzd0MEV5UFM2QUJhRzJWQlBnM1Vrc1IyWlhISmN3cHJuNW5zcFk3UzZTQ0pPRHU0eG1mVQ?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T02:28:35+05:30",
+          "preview": "Alps Digital Devices Share Price www.financialexpress.com"
         }
       ],
       "source_count": 1
@@ -679,6 +1288,27 @@
       "source_count": 1
     },
     {
+      "id": "RT-e074aa354fa83777",
+      "title": "UK's competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
+      "category": "Technology, Science & AI",
+      "preview": "UK's competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp Reuters",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T02:03:05+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "requested_source": "Independent cross-check sources",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONEQ2X2VGQzl5S1NJajNsaElNUU1mRTVsWTc5NWQyY25hUVM1ZVBlQkxnRUF6cGhaZnB6QnNVUEtNQ1o0UVZ1RWI5UFlqUFJjaElmS015NFBQX3BDREUtbjFWRkVrWTIyTVBPb1g5UW41UXh0OEl6eXFKSHZ5TFdpUjI1ZEpVQ3ZhVF9zVy0taGR6dzh6TmFPeUZXTW5ob2hZNnBUb3NwTGttU1BIblc5TS1lMDg3YTdJWndRYk9SMA?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T02:03:05+05:30",
+          "preview": "UK's competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp Reuters"
+        }
+      ],
+      "source_count": 1
+    },
+    {
       "id": "RT-f13381de4a28b458",
       "title": "Asansol mine rescue: Coal India says 'ventilation leakage rectified' amid ongoing operation",
       "category": "Other Significant News",
@@ -721,6 +1351,27 @@
       "source_count": 1
     },
     {
+      "id": "RT-94554541badd770a",
+      "title": "Australian tourist gets back lost passport Bengaluru autorickshaw driver",
+      "category": "International Affairs & Diplomacy",
+      "preview": "Australian tourist gets back lost passport Bengaluru autorickshaw driver The Times of India",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T02:02:00+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "The Times of India",
+          "requested_source": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMGJCRXlQQTQ3RXFyS084Z3dpLW9PdmpUY1lzUWhCeUVEaEViRkRJcmlsMnppbnM0R3pxX3REV2d0ZnNZQXBpcmcwdDVpTVlSNmpHUVpGSGpwenNBZGFjT0ZjWS1vZFFGa1NaU0RIU19nTWg3ZnowMmw2N3o5Q3NTTFN4SHBUUVpCcEJqSXVPS2x1Q2FxX2RSdkJoZklMVTNOQktvdjZhTENfaVpFYTRVQ3hxaFRIM1dVX05nWVZzTmpOeTI0V1hPdTB3QUxBTDQ2YlNYMDRKWno2bTF0eU1HN0xOaVIwWVp00gHoAUFVX3lxTE4wYkJFeVBBNDdFcXJLTzhnd2ktb092alRjWXNRaEJ5RURoRWJGRElyaWwyemluczRHenFfdERXZ3Rmc1lBcGlyZzB0NWlNWVI2akdRWkZIanB6c0FkYWNPRmNZLW9kUUZrU1pTREhTX2dNaDdmejAybDY3ejlDc1NMU3hIcFRRWkJwQmpJdU9LbHVDYXFfZFJ2QmhmSUxVM05CS292NmFMQ19pWkVhNFVDeHFoVEgzV1VfTmdZVnNOak55MjRXWE91MHdBTEFMNDZiU1gwNEpaejZtMXR5TUc3TE5pUjBZWnQ?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T02:02:00+05:30",
+          "preview": "Australian tourist gets back lost passport Bengaluru autorickshaw driver The Times of India"
+        }
+      ],
+      "source_count": 1
+    },
+    {
       "id": "RT-f00e29489586d1cb",
       "title": "Giorgia Meloni's G20 Arrival Goes HORRIBLY Wrong, Awkward Moment Sends Internet Into Frenzy",
       "category": "International Affairs & Diplomacy",
@@ -758,6 +1409,27 @@
           "published_date": "2026-12-15",
           "published_at": "2026-12-15T01:59:23+05:30",
           "preview": "Oil steady, near 4-month lows on forecasts of oil surplus Reuters"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "RT-c6505b804c4a0f1e",
+      "title": "RG tells ECI that Borkar is sole authority",
+      "category": "Other Significant News",
+      "preview": "RG tells ECI that Borkar is sole authority The Times of India",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T01:58:00+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "The Times of India",
+          "requested_source": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNXQ0ZDR6cXBzbUtrNkZKMkRJTkJaR3JoeVBKb205UUxNbmdkU0NNZUh6T1l1SzAwZzFVTTVoN0pKVGpPRkhicnBWbDhyWDRTNEsyclNuYmJRUXhsTXcwTzRVMkhKWENCdkU5UUVOXzRGQVA0T2x5aHM1dkFFaWtkd3dEVHNsVE03b1l2UWlvc21sOWtDdjltdlEzdXFOWjZZdFhNZ1BMNFhtYXNFc0tJdElQONIBuAFBVV95cUxNMXFRcTFaNHAyRzR6RXlpTjVFMFp0QVVfOS1iQnRuNXp2c3dzd3Jwcm45cHkyWmRGQnN4bTBJblZrZzdfNWVBZEJzN3dtX3FjS3YzbEUta1FJazZHbFE2ZmhsU1c0M2RiMUpNVHFaZFNIMlZnZ1JIcnpRdENGRE1aR3lRWGZaMVU4Y1N4dEx2a1hJOE9paDNCRVJ5em03d3VpM2hBUGhXY3FOR284VklNY1R1V1hxSlA0?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T01:58:00+05:30",
+          "preview": "RG tells ECI that Borkar is sole authority The Times of India"
         }
       ],
       "source_count": 1
@@ -1204,6 +1876,27 @@
       "source_count": 1
     },
     {
+      "id": "RT-e556964b7adb5396",
+      "title": "Jaipur man kills wife in front of son, spends night beside body, arrested",
+      "category": "Other Significant News",
+      "preview": "Jaipur man kills wife in front of son, spends night beside body, arrested The Times of India",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T01:13:00+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "The Times of India",
+          "requested_source": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUEJMOThFZ3hLVXA0d0Y5NWhtemE1SXBwSldpWW1uNmhnTmFiQzExVmxmcFBuVFN2UlItTmRKckhkYy0wYmw2X3RXZ1dyUUdNNTJ2STB1SUUzWTJqQW5XZ0p0WGJhN3RaZVhLUmxaY2xsSEo2SWVGWE54ZjlmY2FpYzJ0WGplcENSQjdQRWVqRndtMXhCcHlPWmRjd29QdTJ6MzlnSUFMbTZpbXJqTU85RkFwY2JzWGVBR3NjNXdWR1FzejA1VXB1bUNacnJaQTVtMFUyNjM2TWdGSjJKSEHSAeMBQVVfeXFMTkdxWkN6SV9NQmt5dVY4cWppN0JDM1hLZkFreGsyX1huSWNRd0xOUUUxWW04a2lVbkl1SnVVRUJRTU52OGFzMXZ0bGk5MHFoU2JNa1BrSE42cDRLNGhzX210dnFjSHgwM1VnMDZ4Q2hFaWROc3ZVX3N4dVFIV0pkekNpbjZlbm9PZG8wUlpMbVlxQ09zWUxJV3B1UDZQNUxfaXhvNkJnN19wU3VfZFpDdTNBZ1hvUjJISmhRa0RjWkZ5a0picXh4S0kxYzJ6eUcwOWZhNlVTQzJ0dkktWld0T20yOGs?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T01:13:00+05:30",
+          "preview": "Jaipur man kills wife in front of son, spends night beside body, arrested The Times of India"
+        }
+      ],
+      "source_count": 1
+    },
+    {
       "id": "RT-bfca414fc0a61400",
       "title": "Haryana: 8kg opium recovered in Ratia, one held | Hindustan Times",
       "category": "Other Significant News",
@@ -1220,6 +1913,27 @@
           "published_date": "2026-12-15",
           "published_at": "2026-12-15T01:12:14+05:30",
           "preview": "Haryana: 8kg opium recovered in Ratia, one held | Hindustan Times Hindustan Times"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "RT-5970cf0152044657",
+      "title": "Kang’s meeting with Hardeep Puri fuels speculation",
+      "category": "Other Significant News",
+      "preview": "Kang’s meeting with Hardeep Puri fuels speculation The Times of India",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T01:05:00+05:30",
+      "first_seen_at": "2026-12-15T06:24:32.046953+05:30",
+      "sources": [
+        {
+          "publisher": "The Times of India",
+          "requested_source": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS0pkVkwzdklCYVJ0ZlpQa25LNTZ5ZkRyeEozRm1HRFFQRWVSZnpCR3BmNzNjQ205RlZlellKM2VOT2RaVUg2SmwzTEhpbm1XRHBtZWJlZF9GSUtEbGVHLUJ6OE1ZV3U4Qm9sOGlzVkF0Q1A4UVBzdWh4QVZueVB1U0VRM29EYS1GUUI2VUYwdmp4eG5nY09TV2NtSnI0b2JiQWE2UjVueEpSLXowcG0wMjR1akVfU3pBRFZCYkRYSVRfOHJyMUHSAcsBQVVfeXFMTVhkZTJ0WndrVloyTjdEQ1poai1kbjNHR21yZld6Z1o0eDhsSHRUdXljeDI3clVGd2pBdTRfUldhb1hHRGllWTlqaTRydzJ6ZmYxbkhOcXFELWRGbURMTVBiMkR3aUlsR2piNjVzV25CSkdLZG5jZTIxeFYxbmtvbmI2ODZTUDFlUC1JV2c0b3hkN2xXQmhNcmJyaXlaRVJGRXp0ZmlIb1lTTmxkLUpLdG40ZlR5cWxlbjZwaGZTYy16d3lTYVlvOWxUeTQ?oc=5",
+          "link_type": "google_news_result",
+          "published_date": "2026-12-15",
+          "published_at": "2026-12-15T01:05:00+05:30",
+          "preview": "Kang’s meeting with Hardeep Puri fuels speculation The Times of India"
         }
       ],
       "source_count": 1
@@ -7763,729 +8477,6 @@
         }
       ],
       "source_count": 1
-    },
-    {
-      "id": "RT-804c2da36436910e",
-      "title": "Nandi Awards revived after state bifurcation: List of winners from 2012 to 2016 led by SS Rajamouli, Mahesh Babu, Prabhas | Hindustan Times",
-      "category": "International Affairs & Diplomacy",
-      "preview": "Nandi Awards revived after state bifurcation: List of winners from 2012 to 2016 led by SS Rajamouli, Mahesh Babu, Prabhas | Hindustan Times Hindustan Times",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:40:19+05:30",
-      "first_seen_at": "2026-12-14T17:14:50.361927+05:30",
-      "sources": [
-        {
-          "publisher": "Hindustan Times",
-          "requested_source": "Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPSFQwbk9TajBLNXBhNmxzY09jRjk4Y29jeWh2Z0ZBVWpEaXRYUHdQTlBOdFZfSEE3WEk0a29hWW9jMlpEd1BpeVRQaUxSZlNZaTFncVlsTUpRWnFaWnEwRTBub1Q3a1FPRUM3bGx4ekNnZE9uSnVVbEtIT05FSUJodjYtV0hHR01LaE02Z3JUMkNsa1ZlOF9CWkdXdXcxal8yYm9KVFJGc2xncl9vd1ZuaUlsb0RGc2dRZ1VkV3oxV2FSV0I4cWVaQ01aLWFOLW9CSDRhbFFCWDJYNFhBSkJnLTFWNE5XbnVVU0k4ZEJ0alpNU1VqVVNmMVpFSUNXbml1SE9GTXpHT3VoM25aM0ZHOVFjTkhwZ2JMVGZtclJBVEFVOW1F0gGqAkFVX3lxTE1rMmFWSmNqek9Sa0llb1hSb2lYdGFuWF9OaUxWMnJjcVd3cXZLbFlWMjdCUnZpbkhOVVhnNFY5MlFiVHJmZnRxdlRMa2hPdG9MS3pfQ2xzRFY0Qy10Wms3SGZOUDlYbDhSa00wS0tPejZTaUJwMnRIcGNRTndqOTJobk9UekpnSTYybXhPRndCTHduaEN6Vl9lanZTOHFWX193S2plck9sUUtfVVRZZEpXTWZ0VVpkVnRTLWkxN3hVclkydzhfR0dkdlFtSFAxbXQxand2cklzQmxIRkVjSmZ5MEJyXzhVR3ItTVBlaEc0MWo1UzlFTm4xdndTeUxnYmZYdHl1SjdrWXVFU0JFT21TZHBGbnpkUHdZUHB2WjBFWUhUa3FHSE1nMnc?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:40:19+05:30",
-          "preview": "Nandi Awards revived after state bifurcation: List of winners from 2012 to 2016 led by SS Rajamouli, Mahesh Babu, Prabhas | Hindustan Times Hindustan Times"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-e7e51474e301bbc7",
-      "title": "Mini Mathur dismisses rumours of fued between Salman Khan and Kabir Khan after Tubelight failure, says they remain close friends | Bollywood",
-      "category": "Other Significant News",
-      "preview": "Mini Mathur dismisses rumours of fued between Salman Khan and Kabir Khan after Tubelight failure, says they remain close friends | Bollywood Hindustan Times",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:39:22+05:30",
-      "first_seen_at": "2026-12-14T18:56:25.940546+05:30",
-      "sources": [
-        {
-          "publisher": "Hindustan Times",
-          "requested_source": "Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxONUdkSXMyR2JjRE9KN3NTSWlSN2FPdWpCZWs3Y0pDdlIzcXA5eDB3WjdtbTRWSUNlRUg0TVgtSnUxVEFSeEFFRHIydkRBUEF1YW53Si1mZU4wZ3YzdDRqcW0wc2ZGUkdraldGd2RjM3k3STJCQmFqZFl1MHliVVZVOTIzTW9fZjBsd3NVUTRZOFZ6UmRNT2NYeW1XTzZGcy1zeDRZUmFNOUFUN29RUkVIQ2FZazlBaHdwdVcwWHNIcDd1cXM2U2UyQTRRMktCSFVQR2ZWb1ZpSkdmc3REZGtrWGVuYnJ6aTY1RXktY18yNHd5OHFHWGpTLVFfcVdDNkpsMmZJRGs5N1NwZzdLejZlLWNIWE5rb3JfVnN0V2tMTlZmaXl6YWlYQXJuc9IBsAJBVV95cUxOM2d3ZEhuSTBBZ0l6aHE3UEJQbWE3ZUptZngzS04wbWticnNwSVBiaXpMZXJFZHI2dmhmdUZPS2ZSQlg0OFFhRF8tODZNQUFrRDUzTlVrd2ExZXp5YmhjMC1IcTJnc0JCYVFUazNyZ0J1SUZ0QXozRFdPNG4xNlRWZks3VUtWMnJuZnlicGVEazdtaHg1OVpTWkZGbFBzQ0prc1gydjAtTlBtX1V0RV9QajBTdXpKYW1vTmhEVGNRM0xObWJGWXVVb0s0V2tqRl96ZlVqTFRUYTVFTVVLVThsc2lzQnlWWm1KZlZ2VHdEZG1NSTN2bnd1bFRibG4tTFBXYlpvRkhLTTRTSU9yWTZxRWdtQXdQbXhxaWFGaURLV3lOSUhyVS12SE1QRkQ5WUJN?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:39:22+05:30",
-          "preview": "Mini Mathur dismisses rumours of fued between Salman Khan and Kabir Khan after Tubelight failure, says they remain close friends | Bollywood Hindustan Times"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-2bcb20590d4489b2",
-      "title": "Retail inflation rises to 6.17% in November",
-      "category": "Economy, Business & Financial Markets",
-      "preview": "Retail inflation rises to 6.17% in November The Hindu",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:37:23+05:30",
-      "first_seen_at": "2026-12-14T18:56:25.940546+05:30",
-      "sources": [
-        {
-          "publisher": "The Hindu",
-          "requested_source": "The Hindu",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbHZvNUQ3VGZuZ1p0NlU0bkJGWEdQTVRZZlZ6Q1FWcFpoQ2xlb05vZDl5N1BhMzJQOElIcVpwWGlLVno5a3FKSmpIM2xMUWNYTGxZZTZKWlFQNHlZMTROWmFNNV94WURmWnU2M1RVV2ZNOUJUamZMbXVKNFZlSFRzNHczR20wUkZ3ZkJTU1V1Rl9Bbnh3aFNEWmRSVS1qTjFxbTYyaGdR?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:37:23+05:30",
-          "preview": "Retail inflation rises to 6.17% in November The Hindu"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-496b997c6e770f13",
-      "title": "Mapping the Market: Bitcoin on the verge of bigger losses",
-      "category": "Economy, Business & Financial Markets",
-      "preview": "Mapping the Market: Bitcoin on the verge of bigger losses Reuters",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:35:49+05:30",
-      "first_seen_at": "2026-12-14T17:14:50.361927+05:30",
-      "sources": [
-        {
-          "publisher": "Reuters",
-          "requested_source": "Independent cross-check sources",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdkVyTnZobzdPb0FPMmVfbUpRaTA4dTJBaWFOUVlheWR2QUxRN0M3UE5pN2t6UXVySFROYl8tRk50UmtJQ0RSSmhoa0pHbWJOdUhDQXZ2ZnVkVTFmR3RiOV9NbHk5S3NkYXMtWTRXcjc2cGd2YmhEQjF2M0t0RDZUOUNoX015MEpkaF9j?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:35:49+05:30",
-          "preview": "Mapping the Market: Bitcoin on the verge of bigger losses Reuters"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-3c3b7509bce864ab",
-      "title": "Rupee rises 32 paise to close at 92.19 against U.S. dollar",
-      "category": "Economy, Business & Financial Markets",
-      "preview": "Rupee rises 32 paise to close at 92.19 against U.S. dollar The Hindu",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:34:56+05:30",
-      "first_seen_at": "2026-12-14T18:56:25.940546+05:30",
-      "sources": [
-        {
-          "publisher": "The Hindu",
-          "requested_source": "The Hindu",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVEU3WEVjZEpmY3dVU2hjMlZNRExfQkdtbEJSZWhBRFFfSlB6RHA0SGpDTFpqem5NQmZ6dzA0dFFmSlQ5WjdnM0p4Vk9xYkdYY0VqLXdMaG1weEk0bDZjajRpZmhTSlN3UG9ILUZqSE5QMXFhLS1NWTFNaC01QTc5bjB1WGpHZlU4dU5qZzBrRXF1Vkc4WVo1Z3dUQlNkMTYyeXJQUDNzV3FqdmxmTVFucGFhcGptUUph0gG_AUFVX3lxTE05R1lOUlRSYkpUcDlvakZndmFIeEFJZjN4cEY4SEtOb3czcjNlaXJlQUgwRXB6VDhIa3BCQjR0NEgySnQtdUxVRXA0MjEwZW9oeFJ2Zno0QzVDaUVNUnhIaW1GOTBEQ2VEQ1Q2ZUIwSlRGRjlZbFdlakUyMlRmeHgzQlFvcmM2ZFpsdGtoS2ViQXJVUDZ1SXlEaHY0VkZNODVlWXFBVHdIdGhUNlNmcmoxTV9BVnlkR19jcFY5aXBr?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:34:56+05:30",
-          "preview": "Rupee rises 32 paise to close at 92.19 against U.S. dollar The Hindu"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-66dbca0909cb9f95",
-      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-      "category": "International Affairs & Diplomacy",
-      "preview": "Israel's new cabinet approves inquiry into 7 October 2023 attack BBC",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:33:53+05:30",
-      "first_seen_at": "2026-12-14T17:14:50.361927+05:30",
-      "sources": [
-        {
-          "publisher": "BBC",
-          "requested_source": "Independent cross-check sources",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VMU1BSjVPSTRfRF9qVHpPTzlsNzNOM3F3b0xqRnNJQVVNakhwcmYwM053MXE3MjZsRU5fd1FFSTZrbDR4b1RIX0ZBTlZmcU8xTTF6a3ZaSmRGaFE?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:33:53+05:30",
-          "preview": "Israel's new cabinet approves inquiry into 7 October 2023 attack BBC"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-44b07d4f7d07cda2",
-      "title": "If something goes 'wrong' in UP polls, Jinnah will be glorified here, says Amit Shah at BJP's Agra event",
-      "category": "Other Significant News",
-      "preview": "If something goes 'wrong' in UP polls, Jinnah will be glorified here, says Amit Shah at BJP's Agra event The Hindu",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:33:40+05:30",
-      "first_seen_at": "2026-12-14T18:56:25.940546+05:30",
-      "sources": [
-        {
-          "publisher": "The Hindu",
-          "requested_source": "The Hindu",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc0dGalZ6RWZXQ0RyUDV6NkdyS3dxSDF3NTVkNFZENFdPc3Y2LVNMb0ZIX0hWeHlKV05tQjdzek5WSE1mRkZjTTBzTl9mTDhXU0pkZW1oVmRKX1ZMb0k3T1FvcmxLRGU0R192bFJtMHkxSnhKNHhhV3g3RmFId2lFZ3VMSmloeWNjYTNzOUZzTnd5Z2dVUnR2dGI0VnVDX1JpaVF3Zno2akZYTTVXX3fSAbQBQVVfeXFMTk94RXBCMXQzTW5kb2lZU2E5a2xPUk95Ym5FTV9ldHRYQjd6c0h2enFkbm1TOGlpZXk5Y1g2TUdJaE00Y1BzNTc1T1dFd09EalRBYmE0RWdweExoM1ZHYVppTWEtOHlVSjFvcHRmRS1fM1JNU3hESVY0blo5WUlldHlZRzFZeVBkTlZGQ1RXaUd1cDl0VS1aRDlOQ0tQQi1VYTg2dVJPVG1TNzE0b3FBbG1GUGhu?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:33:40+05:30",
-          "preview": "If something goes 'wrong' in UP polls, Jinnah will be glorified here, says Amit Shah at BJP's Agra event The Hindu"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-5e8c0d8206ae0631",
-      "title": "EV battery supply chains need stronger safety standards, localisation and industry collaboration, say expert..",
-      "category": "Other Significant News",
-      "preview": "EV battery supply chains need stronger safety standards, localisation and industry collaboration, say expert.. ET Auto",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:33:28+05:30",
-      "first_seen_at": "2026-12-14T18:56:25.940546+05:30",
-      "sources": [
-        {
-          "publisher": "ET Auto",
-          "requested_source": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNczI5TnlKRFNHbGw0WTBoeWRHMElHVnZYcEk0QUF0ellpc0NNZ1FYUVFDdklabkI0eDRmc1YxZGpqNWN1UWtuTk0yY04yUVlvdkhiLWFIa2IxR3Y1bnA1czdmY0dLNzlBV0tad0x6LXBMNW5kN2ViQUVKdnVSbzkzanRQWkdic3ktWXlUWUFYMmtUOGJLdEx6X1g3UHRNekZOWW4zM0YyS1NUaXlSdHN1dmN3dGhqb2tGdDQ5VTZtX0NPckdqTTh4VnhGckdOVUZQRDlKNVlkV20xZkF3cW1mSVhYRUlmcGEyS3hkQS0xdzItUjU1RmNuc2lJbUhwemRUU1ZGUlE4YXd0a0xXcExzZGE0U3FXdDhoNTZDRXJPQ1DSAaYCQVVfeXFMTzVfOGVraUk4NUdvVkt1dWJza3BxSXIycEJDY01xQzk1akw4UXQtYnRCVmttTF9PTDMxb2VBMmVtb1Q4Y1BaY1lQMlFON2tlSlFhdkNyNDBlOGNFZ1pJTFNUR3dZb3UtWjBBemJ6UUtZZVdDRXlQNWRtQU4yZGV3Vnh4V1VvXzJXOGhRSlNGWUZrTUVDWjVrTXlOQjVrRVRkRUduOTZBdWFSYmhsSnZLRjBjZU90OTZPSkd5aGVqT1pkX0MwNklfS1RJTzFnckdoMWs3OVY3QWk2TWdRSjFDTlllb1RRUFZmWXI0UkJyNGNaWkRxZlVZOEpnLUdtZG9FQWE5Z0RLRDgwekRhN19VX21jM2VEd2ZsTnNGRTI3ZDh1RWFSSmNR?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:33:28+05:30",
-          "preview": "EV battery supply chains need stronger safety standards, localisation and industry collaboration, say expert.. ET Auto"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-9c0471f3a08c9502",
-      "title": "The business of hospitality: Building for growth in an evolving Indian market",
-      "category": "Economy, Business & Financial Markets",
-      "preview": "The business of hospitality: Building for growth in an evolving Indian market ETHospitalityWorld",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:32:52+05:30",
-      "first_seen_at": "2026-12-14T17:14:50.361927+05:30",
-      "sources": [
-        {
-          "publisher": "ETHospitalityWorld",
-          "requested_source": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdHhhNUgwQ3JWSXpvLXo1WnJnbEpBbmFRUjF0OTlMSnFMZm1rVzNHMkZOdzk5R2VORFluWF9QbTBDR0J4VGcyXzExc3hxOEJsMVNXaGZ1ODNEbWU2dEhMeWdHYkRsLWR1S3N4NUJLZ2tKVGFyalhVRDNrWmdvZ09QWGQ5ZHZKU0c2UnBjZDdNWVY5NFJUMDdJR0VUb1ZyY1RHYks3dHBIN2pOZkpOY3FPenozQ0ZpRVJNNHVwUE9XY2tiNFNZaTBudFJQOEdvZUphTERYS3JwbTFfTU5melVsSjFqMGRaX0M5cE1F0gHwAUFVX3lxTFBmay1GZkl2N2o3cVhKLUZ3RUVKMnFmWVFKRFJtb2poRjhOT3VfaE83cTdQNnYzUWRucW53SGZXUkNqeTM0VGlkZTVoR25aZlNkYjdIYjd3QUNXa3VQOGVtVjAyUXNyc21fTkh3azd6amxLenlvNHQzTkxtbjZWejFfRTNGWUVHd1REc2M5RjFnUXhPZWxRcklmZFY0MDRNR2JYdkg3YllaOF9qQmFSRUdIbHlqaDRiRVVwR1VYcXNlSVdwSjdZa0g2ZXIxTVBiN0paenhNOWJ2NWxTbE1HSWlDaU5DeG9kSmhLMldleXA5Mg?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:32:52+05:30",
-          "preview": "The business of hospitality: Building for growth in an evolving Indian market ETHospitalityWorld"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-081cfba86a28e995",
-      "title": "Public university finances under review in Karnataka; panel seeks audited statements",
-      "category": "CA, Audit, Tax & Regulation",
-      "preview": "Public university finances under review in Karnataka; panel seeks audited statements ET Education",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:32:22+05:30",
-      "first_seen_at": "2026-12-14T17:14:50.361927+05:30",
-      "sources": [
-        {
-          "publisher": "ET Education",
-          "requested_source": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSW1lSUdfVjgwMmozVmV4ZnZWOVExTWxRaUtqSWpqakJ4NURlbTRmaXExYVZuU1hfUVRteEVjYUlpalhDNEZUejFyWlhHX3NqYzVuc0ZaUG9HeGg2TGxOOWpEdGhuaGVNYzlqTVZPQ0E5UjBFQmY4WFNEZzZ6VUw0TEMxODRMOEc5eUJ0Sjh6aEJjOVBUUmppWmU1VnB1bnRCTGxWZkxNMTNOamo0R1RoRHZMNDh2VTJzLVpfNGR5QzNfTWFqTkVxZHZlVnFSVzU4SHp2N1NjSndXakVEM3F1bVBLWXg5LTdXOVHSAe8BQVVfeXFMUGNIbzQ4VU82MlVoeWtza2JDblUtaWFvTzNFX3pFVXJ4V1BHeHFZaEI0dU8tek9waUNXc3MwVHFjcWtZRzFDOTF4REVSUU1NbEtYQ3dWN0YxaXNtYngwVjRPVFJDZG9xVTJCblNzUE9RbWxRVEROVjJyRW9OV1dXVnc4NUZxcS13dEt5UEl4Qk5SWVFlMklMZVRtdmwxbzZwNUNfRkt1ckhzMmxPS050b1FCNHlqZFE4dFBTbHRfN1c4Unc5dGxidEQ4UHhWWFIyN25OQnRzRGdFeF9fUU1EQ2FPV2hwdVoxaHNnZjRReVE?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:32:22+05:30",
-          "preview": "Public university finances under review in Karnataka; panel seeks audited statements ET Education"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-06be1e1ecb60eee5",
-      "title": "Easing memory chip prices may improve smartphone affordability in India: Report",
-      "category": "Economy, Business & Financial Markets",
-      "preview": "Easing memory chip prices may improve smartphone affordability in India: Report electronics.economictimes.indiatimes.com",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:31:15+05:30",
-      "first_seen_at": "2026-12-14T18:56:25.940546+05:30",
-      "sources": [
-        {
-          "publisher": "electronics.economictimes.indiatimes.com",
-          "requested_source": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPVk81LWJPUVhHR1lrM05TeldqSGxKQmtPSVdURmU1Zl9Rd0owZG8zLVJMLXpSbXdHN1hPLTk1Nko0Y0M4ZkZaajY2bDlhT05OTkpKeVNKdGlWcmZkXzlGZnkxOEdMbUdQc3FLMUVrNk9VOWpPVjZpV3JkM0tqNVNwZVdxT09xMFpQd0lwRXZZNXNnRVVqc2VUT0lRMllqSnhkYnhYUjdsODBORm9nd1YyQmJITThOQVlsd1E2QVgyRndxUDNUOE9VYWRLbVpMX3hHZmY5c0VfaEVIaTBPaWJzNktPTWFnbnhNWUZFVkdIY01zejFfYVFXajI1MNIB-wFBVV95cUxPVk81LWJPUVhHR1lrM05TeldqSGxKQmtPSVdURmU1Zl9Rd0owZG8zLVJMLXpSbXdHN1hPLTk1Nko0Y0M4ZkZaajY2bDlhT05OTkpKeVNKdGlWcmZkXzlGZnkxOEdMbUdQc3FLMUVrNk9VOWpPVjZpV3JkM0tqNVNwZVdxT09xMFpQd0lwRXZZNXNnRVVqc2VUT0lRMllqSnhkYnhYUjdsODBORm9nd1YyQmJITThOQVlsd1E2QVgyRndxUDNUOE9VYWRLbVpMX3hHZmY5c0VfaEVIaTBPaWJzNktPTWFnbnhNWUZFVkdIY01zejFfYVFXajI1MA?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:31:15+05:30",
-          "preview": "Easing memory chip prices may improve smartphone affordability in India: Report electronics.economictimes.indiatimes.com"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-b5cb0930341ff0f7",
-      "title": "Bihar newlywed arrested for allegedly biting off husband’s tongue over ‘forced marriage’",
-      "category": "Other Significant News",
-      "preview": "Bihar newlywed arrested for allegedly biting off husband’s tongue over ‘forced marriage’ The Indian Express",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:28:54+05:30",
-      "first_seen_at": "2026-12-14T17:14:50.361927+05:30",
-      "sources": [
-        {
-          "publisher": "The Indian Express",
-          "requested_source": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbHcwWDJYemtTN1kzSTdEUUQ3ZWRHdTB4SmNjaGE2M0kwd0xodENsYWxXT1FWcnhlR3FKaHh2MVpXSHhqVHhUbGhMdTN5RWsyOGNhR1RkSllNSWJVSWhmeHVqRTIyZnZHc2pKOGEyZkJxYWtBUTZ6bXhDS3ZpNzlpampuWEpZNmszZ1ZuSUhqb2FOVXkwdC1XUmpLbWVZN3gwcjhBQU01NXhtZHdvS0drU0hYNExCWjB60gG_AUFVX3lxTE0zZDFSRkpLQmFyQlpINVR2QnNJdjBGT3EzYnZoWjl1dldaMno0U1l4WERHRUhGZ2ltTEgtS09Na2V3QnVMN1N4YThvZzZkdnBsV2V5LWJPQnJqZkxyUG1xdXl4NXd2WnJDSFNUdTFQVEFBMHE2UmNRbDdSWWlmTlhWbzNkbzctV0k0TUpwODVYYVAxdF9BWEdYb2l5UTBoaW5fM2lFUm11b2ZxOEVRWnRiTGI5Q0UzLWpiaDR3TFE0?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:28:54+05:30",
-          "preview": "Bihar newlywed arrested for allegedly biting off husband’s tongue over ‘forced marriage’ The Indian Express"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-b6412a36b54bf390",
-      "title": "What caused Microsoft’s 11-hour Azure outage? Company reveals key fault | World News",
-      "category": "Economy, Business & Financial Markets",
-      "preview": "What caused Microsoft’s 11-hour Azure outage? Company reveals key fault | World News Hindustan Times",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:28:17+05:30",
-      "first_seen_at": "2026-12-14T17:14:50.361927+05:30",
-      "sources": [
-        {
-          "publisher": "Hindustan Times",
-          "requested_source": "Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWVQxbkxDYVducUpRNWpGMHRjME9jd25VSENGLTBjMHFtV1EwYnoyN0pRa2k5c3VYRWhabldobXZOTFBTdlkxN0FURGtTS25hS0lIMzJsUHBDVnMwdXc1T1dTWWl6b1RMbTFlYnc1WkJlNTJtZHdUbmtmSThJQmZIZk1iRHNYcFM1V0YxQ2xBczJyTnFnbDR2bndwc0lsdWNleFhzWGRmU1J5dHpPU2tSODFyMVplWVBoNVVmOXEweE9VbnFkMjdqX21zbl90RDVVMXM2a9IB2gFBVV95cUxQakJOdkNtd0ltOER2dTZ1OFhUVXNwUE9TdDQxN0JqSzVSeEtuRnZvQ0dyY2ZRczlYUnlodERtNWN2VHVYdnppS1FxdnExM3cxTjdNNEQ4U1d5RmswTWt2ZWY0cXpqX2dNTTB3YkNndW1xRHB2UDJrRTc0UU90VEFBaXFqVE9JX29MdHczT3FlUW1FQ3packMzZWczVmVTZFBSZkRaYzU3U0ZYYnNLNF82UlBoU0xvbUFMVVFZcTVzdlcybWxzdGdoQktUVEkwRVZkWm9zTnJTMFFEUQ?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:28:17+05:30",
-          "preview": "What caused Microsoft’s 11-hour Azure outage? Company reveals key fault | World News Hindustan Times"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-e90220973a8cbe63",
-      "title": "10-kg LPG refill gets ₹500 price cut under deposit scheme",
-      "category": "Other Significant News",
-      "preview": "10-kg LPG refill gets ₹500 price cut under deposit scheme The Hindu",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:26:06+05:30",
-      "first_seen_at": "2026-12-14T18:56:25.940546+05:30",
-      "sources": [
-        {
-          "publisher": "The Hindu",
-          "requested_source": "The Hindu",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWUhCdnJheXNCMG5QRlFwVFNkbnBtTzU3WmFILWVNMDh2bmtCdVI3UXpJVUw0RkFLcU9KeDF0SkdQTjM2eU0zUndFSFRKRzNfSFQ2VzZVbFJTN2R2cVZ4OU5YazhIY1FTdXg1RUxaUXN6QjFaQkUwOVB3OWxNMWJCU0hxclVXYmIxOXlSTFZ0Z3ozUHRtR2RNbjdwa3hzdURyYW0xLWt0eTlIUGJ3eEZ6d21saUF4bHh4UVJr0gHCAUFVX3lxTE9ITU9hd0c1N3JOT2dwZTNKV0VLU1lVYk5pMG5PSi1xX1BiOWZZM2hiQjVGRXQ2Y2ZHYjgza2hGY0pFNFVTdF9YOTNxSzkxak0wTm1ucUZ5SFlrZmlEX3R6QWcwVTdFbHYwekF4R0NPa2pyUU1yUlEzcEdxY1RCX3ducmtPWWU1VWtoOXoyTzJTWU1fZURrWEN3VXlQR2d5M2Y2SzRwZDc3ZTFOWk83N1RBZlhoQkk4UHRFVDh2OUpWTjN3?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:26:06+05:30",
-          "preview": "10-kg LPG refill gets ₹500 price cut under deposit scheme The Hindu"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-3c1d19a3267b0cc4",
-      "title": "Morocco's king hopes Moroccan-rooted Israeli PM Eisenkot can heal divisions",
-      "category": "International Affairs & Diplomacy",
-      "preview": "Morocco's king hopes Moroccan-rooted Israeli PM Eisenkot can heal divisions BBC",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:25:44+05:30",
-      "first_seen_at": "2026-12-14T18:56:25.940546+05:30",
-      "sources": [
-        {
-          "publisher": "BBC",
-          "requested_source": "Independent cross-check sources",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpSVgyWEdDZk9zOGV5bWRyZ2QxWG8zT0YzcXZVLUFjN3FYWmJVWWFYeWsxSFUzN1FNejhCNEl0X25zTkZ2ZWF2UHpBVnF2T2dfbkNjUmV4WUphblE?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:25:44+05:30",
-          "preview": "Morocco's king hopes Moroccan-rooted Israeli PM Eisenkot can heal divisions BBC"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-0fb0a4173659e7b6",
-      "title": "India exports rise 10.2% in November, trade deficit widens to $33.54 billion",
-      "category": "Economy, Business & Financial Markets",
-      "preview": "India exports rise 10.2% in November, trade deficit widens to $33.54 billion The Times of India",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:25:00+05:30",
-      "first_seen_at": "2026-12-14T18:56:25.940546+05:30",
-      "sources": [
-        {
-          "publisher": "The Times of India",
-          "requested_source": "The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaVhEd2piVG1uajBKeEN1LVE0MmtoNzRUT3NjT1VqNEp4YWc0dnc0ZEExdEw5VWgwNExPWWxIeHVmalJLY0Y3ZHpLWTA3MUVyQU14eGQ1SHgwYmQtY0hjcl9XajNaOV9GOGo0MlR2dHhSYWZuVF9uWlMzcU5XeldJbnJMUzc5ak04UHVVTm9SbnFydlFNWEhlOUhFTlo3a3hmemthWDM0Z1hDUXpodWxjY01pWHlzYkVnSkVMY255SU14b1lLY2V1VDVlWWE3WXdkeWZfUWZxMElKZk5wMUx4ZVBpSEE4bVAxdjVVdlM1anPSAfYBQVVfeXFMTnlxOEFQSDc0dFNjR3VYcEZfeXJFNWExdWRialZIOGwtM3ZUWFNxWG10TFFKVlotT2p2MmxHdHNSLUVPSlFIamtxdktsWE9EUHk1NjlxWVpxWjZIbms3MVR4YnBVajZxVWhTbmhTb2VSazhtZTlvZV9VX01Fbk1GajA0Vk9qVGNrZFhUaFM4U3l2bExaYktCUFg4ckprWWZxSFNRcWtCYTR5c3l5UDRMbkxQZWVqSWRyWnFXZldaVGpjXzJNRzBvSmhFS1gweVJBWHhydzd0bWRhTjJvaFhXVl9CMUpDakxkNy1RSF9RUXE0dWtKYy13?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:25:00+05:30",
-          "preview": "India exports rise 10.2% in November, trade deficit widens to $33.54 billion The Times of India"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-5dc819838156ce7e",
-      "title": "Trump offers G20 leaders rooms at his luxury Golf Club in Florida: Here’s who is staying and who is not | Hindustan Times",
-      "category": "International Affairs & Diplomacy",
-      "preview": "Trump offers G20 leaders rooms at his luxury Golf Club in Florida: Here’s who is staying and who is not | Hindustan Times Hindustan Times",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:24:55+05:30",
-      "first_seen_at": "2026-12-14T18:56:25.940546+05:30",
-      "sources": [
-        {
-          "publisher": "Hindustan Times",
-          "requested_source": "Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQN2xWMzFXdlRMYS1GMmcxcUd4aS1seVF1VEE5NnpPQmI4ZUlIS3I3T2JfYnRDZWtIb2NuaE5fUW9WeXllT0xTNm5EaXltSC03SkVfUE11ZER2UW5vSkVBVC1FLTNvQ29IVjNOZ1RTN0s2MXA3ZFhiSXoycGlISVhWSXpfdkVabnBHVkplc1MxaFNWNU5pX3B5UzlXZ1dMOFVDWWh4NFExVnZ0Z2tLSnNXYk5wczNrQUdHZk5JR1lXa0JuVEJZREIxaWc5RHRfdHVnNkJlZTNxbzdzcTlWeDYwX0lB0gHnAUFVX3lxTFBTeWU3TU82eEZjU2E2ZXVpdDZPN2gyYnZGS19wQTdUU2ZrRURZb2hxM2luMmdNZHZHdU5oTkhwZGpaNjdfOHZ3MUFIcDJFV2RfUnNuT2N1b0xIbTlzUF92ajhqdkxVX3lMOWwyZWdyUjJUWERfOXN0MGFpaThFOVhNNmpicGctN0RYanlzNWlZN0t2U1RYX3FnODVyRk90amxHZzZLZ0lZOFF1Q3JUQzlPWEQ2SGxmcUFZOGlWMWZrY0ZxUlNaN0VIRGQ1QS0zT05PbWhHc2FqNUFON0liRnE2SHJyUW5SUQ?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:24:55+05:30",
-          "preview": "Trump offers G20 leaders rooms at his luxury Golf Club in Florida: Here’s who is staying and who is not | Hindustan Times Hindustan Times"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-6146855277fcf9fb",
-      "title": "Knowledge Nugget: What does the Human Development Report 2026 reveal?",
-      "category": "Other Significant News",
-      "preview": "Knowledge Nugget: What does the Human Development Report 2026 reveal? The Indian Express",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:23:14+05:30",
-      "first_seen_at": "2026-12-14T17:14:50.361927+05:30",
-      "sources": [
-        {
-          "publisher": "The Indian Express",
-          "requested_source": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZXVldlVKN1g0Z1hYdGVFcDE3cmJxNnZOb3ZwWmpaQTdLN0g4V3BIckpGaTdydVBrNVdJckJiVk9sWnNYdE55SFJ1bkkwQjJuT2dma2Y5WE5zSktqaTByLXY3bFQ2djlZWEp3LTgxUkRuaEU5ZDFCTWkwLVJTUXB6aFZaRVZkYlpNTjdrcDhDaFZERUZxRnc1VHBrV2tadW1XeWRoUV9YZVRpTU14ZEYxYW1UVklJZXd0MVZKTlVDa3p4S3M2b0hmc1EyQUtpaVgzUlpGb2VRM1dCQdIB4AFBVV95cUxNbGF5YU4zNV9DVFg2bkh1WlQ4VHlYaEVmVEd5V3VnUTBwTERhTFpkTWJwSG9YakpDMDVqcnpjdkpoc3JjdDZoYlVXZVBBWENZYU1TZm5hYW5tV1AzWXNSQXkwUHg5M2VrYVIwT3NYeGw0SVQ4RXhqWERvUGtoRUZkb1pnVUFPNTVLV3NxQlNMbWNXLXluSm1kbkFIcHBYMGFYWDJwYl9aRkNmTWh6N2JqSDhvWElrWkE3Y0VKVHIwVVg2Ym1GSmRiWUtCdVBLam1tLXVRU3l0SU9sakY1WVpIeQ?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:23:14+05:30",
-          "preview": "Knowledge Nugget: What does the Human Development Report 2026 reveal? The Indian Express"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-867ea8e0ec1b8192",
-      "title": "TSX futures muted as metals losses offset oil gains; Fed concerns linger",
-      "category": "Other Significant News",
-      "preview": "TSX futures muted as metals losses offset oil gains; Fed concerns linger Reuters",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:22:18+05:30",
-      "first_seen_at": "2026-12-14T17:14:50.361927+05:30",
-      "sources": [
-        {
-          "publisher": "Reuters",
-          "requested_source": "Independent cross-check sources",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbUVqSmRmU0g0UV9jeERicEwyVHQwdWIxUlpzRTZHNGpfVkpDOGlKVk9TRFJwU0VGamNoQmV1ZEM0ZXItYVo4UXplMzNWWEJERUFqTUxuNE4wY1lhT3lHTmNscm85NHFuRFlGNmp4WUtldjFZQTlLcWp2Yk1vaDhkcFk1THFuSWg2aU5qSWNROS0yamNucGVQWjJKeU9FYU9zb2hhR0dGWmZlRXRlQVlMNWt4NTRhZHc2TFZZ?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:22:18+05:30",
-          "preview": "TSX futures muted as metals losses offset oil gains; Fed concerns linger Reuters"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-5021da275d6b11a4",
-      "title": "Hyderabad BTech student quits security guard job after landing US startup internship | Trending",
-      "category": "Technology, Science & AI",
-      "preview": "Hyderabad BTech student quits security guard job after landing US startup internship | Trending Hindustan Times",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:19:07+05:30",
-      "first_seen_at": "2026-12-14T18:56:25.940546+05:30",
-      "sources": [
-        {
-          "publisher": "Hindustan Times",
-          "requested_source": "Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMWNmZjRSSGx4bjk2aTdaU3BLVlk1UU5nSDZQVndOQjZlS3ZBNDlmSTFPMWd2VXBXQTVRVUxxMlVMbXlTNE9tcFJhelJMMzd6alM2M1UwQ0haOHBvOUR6OWFRWG52amZBNDVuVUo1bERsY2RfRFYxMXVsMGoweF9icFlObXdrdVhPNkZzck52N1JoaGpvSzNtdG1DR1pfb3Y2cHZTS1k5Mi1RZ1VJRWRUUEtzN2JnZGxyS1I3OG8xdHBZdWhZNzNiTW5ENDVMcWNORHVVTEo0Z0R3Q3dydUHSAeMBQVVfeXFMUE1JNVhZMnFDZXJ3eGd1ZmtBdk55QUFyWXZpSnd4Nl9uamhTYXhwWG4tRHBfX2N5VGlKMGR1T0p3SnNCY3ZCaUpkbE1JUFp4akE1ZG95clpoaEgwcy1ualcwazJLR1Y1RXBkNUJRUmhrc3p4czBIZTk4S1NubUdpZXBmRmUyQzJCQmRKdG02NllLRWE0RG85bHZQT0RqaHhQLXJBMjRNVVZOamg1cWY1MEJMUk9yOW1za2dWclRxZFdMa2E0Q18zcHpNYllXNzBJVWZ2N2RsdmJ4M3VPX2dnanY0V0k?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:19:07+05:30",
-          "preview": "Hyderabad BTech student quits security guard job after landing US startup internship | Trending Hindustan Times"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-86b691cd83f1d20e",
-      "title": "November CPI inflation at 6.17%: Onion prices up 118%; eating out gets nearly 11% costlier",
-      "category": "Economy, Business & Financial Markets",
-      "preview": "November CPI inflation at 6.17%: Onion prices up 118%; eating out gets nearly 11% costlier The Financial Express",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:18:35+05:30",
-      "first_seen_at": "2026-12-14T17:14:50.361927+05:30",
-      "sources": [
-        {
-          "publisher": "The Financial Express",
-          "requested_source": "Financial Express",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUnpjaGlWXzZMSmx0Mjg5Z3EzRm9aVkdJMWlNUTNNMG1TOTlPaXZEU1hrZkJYekJzSnFqeUpDdHVRWGhrU0NsQ3VoOEd6YlpuZGxxRndZdTJ3dzVMWkhHaWRoT3dlY2VDMGVkaUJ3MFBvblZMYnlXdVhqUVNEUlhXUGs5cXR1VC1SZk85bm1MdkNYN2Yya1dmcDRlc0F3SzNtSU92RHM3SVFYOFVndnBKY1JBRzlsbmUzeTUyZm5RZzNSZHlpYlNCcERuYWpVTTRXM2fSAdgBQVVfeXFMT1FfQlcwR3g4X0xPSFhMUmtrOTVUa0pfTS1fekdKbjk4UGdxQTFVMnJYN0Jmb1ZiYjZJZ2V2c1ZDcVVCMkMzUjdqSkJTZnctT25YbldhRmM3elZERzNMQmFRejdyMHdqVUVKTC1fcGpkYko0QUQzbmpZdmpRcjdwX3BkZjRRTnEwNXhXSUNodW1WcV9mTE8tUkJwdXNNX3JVcktWNWlkV2s3WDVHNWZmUHdLaXhlTEpld1J3ZWIwQ1dWTFRxTlc0RV84VmJteUtnYlJTQ0VzTVY5?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:18:35+05:30",
-          "preview": "November CPI inflation at 6.17%: Onion prices up 118%; eating out gets nearly 11% costlier The Financial Express"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-62b1074143abc9f0",
-      "title": "GUJCET 2027: Registration date for Gujarat CET announced, check notice on gseb.org | Competitive Exams",
-      "category": "Other Significant News",
-      "preview": "GUJCET 2027: Registration date for Gujarat CET announced, check notice on gseb.org | Competitive Exams Hindustan Times",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:16:31+05:30",
-      "first_seen_at": "2026-12-14T18:56:25.940546+05:30",
-      "sources": [
-        {
-          "publisher": "Hindustan Times",
-          "requested_source": "Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSkFLRml3a1lYSEZReWJaNWZfQXduc0dRYnNjUzE0TFdCQWtLOTNmcWdMOU1PLUtrQjEydDI3em52TmhFelBNd2lhako1ajd1cDNwaS1jeTJORF9NWWtQZ2Z1dnczU2Jna2dDOWtWT2NYTm9oMjVWcVVHX3pZbzFQOVVrS0xqeUF3ejNGcjFqSkhScDQ5andhTHl6bWRQTzRKVHBYOGdVbjhHc1diVUg2Y3dHQ0o5Q0Z6cEVJN0FHazZEU2NSZ3BMTnJaaUw1YjdpODBHMkQ2ZkZPWXB4R1BZd2tQNXFmQ0NpUEJNemVVMnHSAfYBQVVfeXFMTU9xdWg2NWR4WHRGZ2JIXzJldDBxdjBiRDZTQURYbnpUckNlek1jYjhrOWJTcW1RYnBwMFdEc2hQcUtBOUJLWnNpbWRrWk9LVkxCejVsMWNfeERialFYY2VZMnBJTzdlQml5dUFGVjE1SDBRNk1UdzRtZDdab1FhcjNuVExvb0I1QklJWmVTZGplTHRtMktjWjZtR2ljTktuQ3hBbUJRczZuaGxsSUUwMkVWSXFfRDZPaTZnUkhGUWNJRlNkS2FOVWRZR3pfSnZ4YlVRMV9xclhTdjBuMDIyMmhQa2oyaVRwdVUyTGZibFdLaWgtdnZ3?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:16:31+05:30",
-          "preview": "GUJCET 2027: Registration date for Gujarat CET announced, check notice on gseb.org | Competitive Exams Hindustan Times"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-fbca1a14f97f1de1",
-      "title": "Sonos launches Beam Ultra audio system and Ace Ultra headphone; price starts at Rs 44,999",
-      "category": "Other Significant News",
-      "preview": "Sonos launches Beam Ultra audio system and Ace Ultra headphone; price starts at Rs 44,999 The Times of India",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:16:00+05:30",
-      "first_seen_at": "2026-12-14T18:56:25.940546+05:30",
-      "sources": [
-        {
-          "publisher": "The Times of India",
-          "requested_source": "The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbTdhM1lOdlRfU2dCR2htTVdNS0h4ZURpOHJzU1B5OGljaHlVQWRFcEdnUzNSQVQwRmFqTHRFRExqa3VOOFJjRXhVSEMwRFNWbjNTdnk3Ym10VzRIT240YlJNZUtlNU9Da3Nad2M1TTY2MlAtSzJNdVkybWZHYlVPWkxONTQyRmhOX0ZVakVCZkRjcGZwbHBMcGtFaXkzaXFudTRJLWJQSEYtR2RPOGM3OUdrUno5ZGY1NzBqajR1TzZpTllQaEpVdTlnNlM2SVYyVlp4TENwQ3FreUUyZ3huMFdVV1REdThndkU4SlpQMEduUm1hZkpCQ2JB0gH_AUFVX3lxTE9KdkRQRWxELVlxZDlyZExhc2xEbHRfNTJtRUY0TnVlXzBYSFlIamV6Q0RRdUd2RHN6bnNET0F5ZnJyWlYzVGtLRFhjVGxYZXQybUlNanFGcjNUbnVfQmpOU3RfN3pDQy1XTW5ucFpjX3VVdTRrcktYU0xldGxqWTN6eklxTUs2cU5EbFVMejhTSDBlVzc5X3QxeWY5LUhQbndEazlhVnIzejMyZU9HeDh6ZkRERFJtbEFoRUpVdmdlNmkwNmlXU19QQzl5Z3l3dFU4TFJHRDJXVUZKa1FrU0tqbTdaa1BWWEFRSS1FNFpucFV6RDRqVDNkZHJ5LVNXbw?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:16:00+05:30",
-          "preview": "Sonos launches Beam Ultra audio system and Ace Ultra headphone; price starts at Rs 44,999 The Times of India"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-e64dfb78246c8763",
-      "title": "'Rise Up Against Them': Netanyahu's Blistering Attack On Eisenkot Govt",
-      "category": "Other Significant News",
-      "preview": "'Rise Up Against Them': Netanyahu's Blistering Attack On Eisenkot Govt The Times of India",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:15:00+05:30",
-      "first_seen_at": "2026-12-14T18:56:25.940546+05:30",
-      "sources": [
-        {
-          "publisher": "The Times of India",
-          "requested_source": "The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaVdlcjlsZEx4UnpqVVFRbEtZX1hIZDFiQWhQd1hvZlBPOFI4MzgtbGxVV3AzT21YVHZQX3Y4LW5iYU5nYlpJd0dLWXhicFdpbnZCRlhJVHdfRnZpZ0QzSC1CaVE0V1RRV2xEdEVaYmVUaDA2UmV5XzcxV2tmaE5ZX2VFRWhwSll3R0FaMUlkc01kdjRRT1NqanQ1WWpoelJXTmd6MlBFZVFDa3V1aVFkaFA1Nl9NWU5tMjdscS00NDdCLVlaaTZ3LTlWcTJJR0NnaFhvbVR2TG5EU0t0UGZRRtIB5gFBVV95cUxOTFROc2kteVp1MXdON29PMElEWTVoVnhTNnFsX1c0WXBWM0RQZXhyblZKUkJLUHJGc2Q5VTlHMW1NYzRkRlBXN3BMX1R0NWVvNGh4VXl2OXh2QmFBV3I4UDlzLV9Fa2pqdmg3VkxCWkdvNXZwVEw0XzRIc1cwNEZEd1N3MFNCLTBXRVUxcDYyRFptcWVFazBlc3FzQkNYX0ZMd1BwckdTZGZOZWtzWTdFTVVnOWJWZFE5ZDVfallRSlpmRU04Q3lVaDNVRjRXNnd1SEVXUzJSWUFpLWExTldPRVdUVUIxZw?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:15:00+05:30",
-          "preview": "'Rise Up Against Them': Netanyahu's Blistering Attack On Eisenkot Govt The Times of India"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-7f4ddcb1a3c1b657",
-      "title": "'Rise Up Against Them': Netanyahu's Blistering Attack On Eisenkot Govt",
-      "category": "Other Significant News",
-      "preview": "'Rise Up Against Them': Netanyahu's Blistering Attack On Eisenkot Govt The Times of India",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:15:00+05:30",
-      "first_seen_at": "2026-12-14T17:14:50.361927+05:30",
-      "sources": [
-        {
-          "publisher": "The Times of India",
-          "requested_source": "The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaVdlcjlsZEx4UnpqVVFRbEtZX1hIZDFiQWhQd1hvZlBPOFI4MzgtbGxVV3AzT21YVHZQX3Y4LW5iYU5nYlpJd0dLWXhicFdpbnZCRlhJVHdfRnZpZ0QzSC1CaVE0V1RRV2xEdEVaYmVUaDA2UmV5XzcxV2tmaE5ZX2VFRWhwSll3R0FaMUlkc01kdjRRT1NqanQ1WWpoelJXTmd6MlBFZVFDa3V1aVFkaFA1Nl9NWU5tMjdscS00NDdCLVlaaTZ3LTlWcTJJR0NnaFhvbVR2TG5EU0t0UGZRRg?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:15:00+05:30",
-          "preview": "'Rise Up Against Them': Netanyahu's Blistering Attack On Eisenkot Govt The Times of India"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-11fd4fc6d4d24f4d",
-      "title": "When Mahatma Gandhi visited Kashmir in 1947: What happened during his only trip to the Valley",
-      "category": "Other Significant News",
-      "preview": "When Mahatma Gandhi visited Kashmir in 1947: What happened during his only trip to the Valley The Indian Express",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:14:53+05:30",
-      "first_seen_at": "2026-12-14T17:14:50.361927+05:30",
-      "sources": [
-        {
-          "publisher": "The Indian Express",
-          "requested_source": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdUZCaXdCNzF6RU5rOGtIdTNibkV1QnhyOUpvanFIRDFPRUkwZm5JOThWNnlWRG1nN1dFNy10cDhKQzVWTVZCekFOam1saU1PX2I0UkVKdHRMY3duT2s0bWRHOHN5Z1kxclFjeGl2aDBBUDVOLW1GX0M1T3hiR2lUWEdSSGR0cExWWU9NWEVyT0RsQjJGaXFCMWdKTXhyU21iUm1GWHgzand2TnpoenZDTWZKN05lTFZUY2hkN2ZHSEx3alFDSmExSTBTU3JhRm0xODhzdzFjUEhxdzRFb0HSAeQBQVVfeXFMT2VxRkJXc0d4QjFON3B2RjBpRTNzWFBxU3hYaVRNMmtZd3V5QmdYREI1bFQyWklkU1lETE9rcEFOZnB1bV9nanVTM2NaMkR4WGlWLTZWVUZTdHl0akd1S2pRcEdRQUVkWlZ1QlpnMG1ydDJ2RkhjNS03c3kwTG1QYUdEd09FS1FiQ3NUb3dMYTczRUxNNms2aFZNalJlY2ZGQWxYMG4tWGxtRlVTNEJWLWp6WVFtV2FLaWtjXzdZaWJPaGplRHhlTjdvSWZ6Z0lOMHU2cmZ0a2p1TV92SWl1cFJPa2Jm?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:14:53+05:30",
-          "preview": "When Mahatma Gandhi visited Kashmir in 1947: What happened during his only trip to the Valley The Indian Express"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-b07bedb0ca5d95a9",
-      "title": "Rajasthan passes UCC Bill: What changes for marriages, divorces and live-in couples?",
-      "category": "Other Significant News",
-      "preview": "Rajasthan passes UCC Bill: What changes for marriages, divorces and live-in couples? The Financial Express",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:12:27+05:30",
-      "first_seen_at": "2026-12-14T17:14:50.361927+05:30",
-      "sources": [
-        {
-          "publisher": "The Financial Express",
-          "requested_source": "Financial Express",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZnJnYlk2YVM5MkRPZjJ0TlB4SUxvSUhhcGhLWkdtdE9RQnNSdFZscXRUS2tWT0Q5Y3pRdVJFS09nWXJxNDdxdGxkQ2x3ZUhuNFNxSmE3cUZfRWpndzdFdE8xQ2w1Q09vNFNpdE1NTDJUY2R4TVBEaDBIUEFlcjBaemZfbmp3Mm1uc3RrZWZsaER6Zk03N0dHWmRYRy1fLXJMMXktLTVldXNkOS1zWUc1SndHSmFRUlpIemc2R1p6VlA2UUYzWXE4ZWtNd2M4WHfSAdYBQVVfeXFMT3RIblAtVV9xOE5mX29CTGZTdzcybHR5dm40Tkx2TklaOUg4OW1PWWNya1B2Umx3ckVUaWpHZkROVUtFcmVPWTZfNUJrNDRKVG9udHBOWmYxVExBWlR0VzJhTkc2YjV5Yi1BME91SlRvZ3FQYmZQR2tDRzZFcV93elBZZWtPWUJCcWhRVkdLSEVfVmdzYlRFWElMenFXNnVHWmpLYTNJR0ljNWdRVlk0R1h5Rm1oWG04bGJRSklxYldQVXJ4UXZ3cEpVems4bzZObVBhaXgxQQ?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:12:27+05:30",
-          "preview": "Rajasthan passes UCC Bill: What changes for marriages, divorces and live-in couples? The Financial Express"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-a4bec984f2b1de6f",
-      "title": "India-born Nithya Raman sworn in as Los Angeles mayor with 7 women in top team",
-      "category": "Other Significant News",
-      "preview": "India-born Nithya Raman sworn in as Los Angeles mayor with 7 women in top team The Indian Express",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:11:33+05:30",
-      "first_seen_at": "2026-12-14T18:56:25.940546+05:30",
-      "sources": [
-        {
-          "publisher": "The Indian Express",
-          "requested_source": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd0wzUzd6TFlkN0FMakZCMHJ6UmdUVzE1T29sZTZaR2ItZ0dRUnpobVF6S1dLbks2aVUxY3d2ZDdERVRZV2g3V2dCWWhWclY5SW9sY0ZaLVhkZDhUX3NjUzA5c3VmeDN4RDVRdVU2SlhvUGJwZko4Y3owajRwcXUyZ1VpZEc0SnRzN0ZsOHNVZFIxY2xZZGgtNHNrdGNMU00zWm5nSGxuRUdfbVZLN3h0d05kQkdjMUZCR3prTUljU2VrT1Nm?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:11:33+05:30",
-          "preview": "India-born Nithya Raman sworn in as Los Angeles mayor with 7 women in top team The Indian Express"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-56584355042b7ebe",
-      "title": "Netanyahu says 'We've only just begun' after protest ends in violence",
-      "category": "Other Significant News",
-      "preview": "Netanyahu says 'We've only just begun' after protest ends in violence Reuters",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:10:28+05:30",
-      "first_seen_at": "2026-12-14T08:49:29.481632+05:30",
-      "sources": [
-        {
-          "publisher": "Reuters",
-          "requested_source": "Independent cross-check sources",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSjFWWVFXYlJ5R0E5U3ZuSHA3d01VUVdSQWtkR040cUxmMjg2MW5KUG9CdUZWNnB5bWUyTEFSa3U0YjBFOFMwUHRoS1pmbzNpbXQxQWNCMnRfN0txeEtLbzR5UWs0RDZtVkg5cFlGZUlCbVhGQ3FfNjNNcmlZYlN5SzNKNF91T0lsd29rQnlleUpBOUJISzVKS2dXUWRLdkNUQXJoVWpfamw2OGl0UGZsQ21nUTZTOEhl?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:10:28+05:30",
-          "preview": "Netanyahu says 'We've only just begun' after protest ends in violence Reuters"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-baac936403348ec6",
-      "title": "AAP MLA Dalbir Singh Tong joins Shiromani Akali Dal",
-      "category": "Other Significant News",
-      "preview": "AAP MLA Dalbir Singh Tong joins Shiromani Akali Dal The Hindu",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:10:01+05:30",
-      "first_seen_at": "2026-12-14T18:56:25.940546+05:30",
-      "sources": [
-        {
-          "publisher": "The Hindu",
-          "requested_source": "The Hindu",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWEllQk5ST2poTmJoN2VIVTlKVXEyVUhlM21YcUVuLW54NUtmRm82QzBqZ1FjTXB6Y3FuYlpQMzhmX1lMVW5xMEdicnZDdUpIVFV5NGQyWlF3MURoNHlZeGNVSHo5bGVXSERXVm1MSEVfZkE4N0NQV1dlc05YbDZRU0pqaGxTZ3R1REVrb3NZb05FZkNpRzM3bkYtYnVUZUJyVTNDZTRLNWlZVkR5bEtCV0Eza0FEaHBP0gG_AUFVX3lxTFBvMnZkQ3FVZGJCbkJOenM0VERzUjZka21rcFdzWWJUWGV6LWplR0FGY0psaElnVzJwMTFVQ19RSnZob1hQRHNmZW5TSFJGYWFveFBWWmoxNVhfNVJQNkFWRFpUQ1JjMWoyb21MYzhoZ2lHS0xZSU1Fb1V5TEhFcEVyYTVHckNSS3R4TWtWdnZ6MUlvOHVtS1FVbGc5UUlCZXhfdlBJMG8xZm5SSXNnTWJLMW5VTkFIM1lTR2haSkZv?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:10:01+05:30",
-          "preview": "AAP MLA Dalbir Singh Tong joins Shiromani Akali Dal The Hindu"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-5596c7b90e66d010",
-      "title": "‘Why seniors spared?’: Supreme Court questions CBI over ‘selective’ probe into bank-builder nexus",
-      "category": "Economy, Business & Financial Markets",
-      "preview": "‘Why seniors spared?’: Supreme Court questions CBI over ‘selective’ probe into bank-builder nexus Deccan Herald",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:09:55+05:30",
-      "first_seen_at": "2026-12-14T17:14:50.361927+05:30",
-      "sources": [
-        {
-          "publisher": "Deccan Herald",
-          "requested_source": "Deccan Herald",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQ3QxcVVHQjZIb1RwX3d4VC00ZTF5dGI1OWF0WmE1N3M5d25NYXN0NzU4bkR2R3h4OGhic2czNnRlNTdRZUhQalpNQzdqOGE2Q2hfci1hSThoVDZPNGJVZXliWXZZYjVWNG1GTXVLQW9hdk5WNHdJM1J0SkFmODhmZDQ5N0U2Z0FISlZpMnlONVNod05JUlhHYktFM1lnR2NDVDdWWmhMNDgwcU5DWi1XLVdQMXhzdkNuUktLYXBBUE1EcElENmQtWXVhYVdQZ0k?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:09:55+05:30",
-          "preview": "‘Why seniors spared?’: Supreme Court questions CBI over ‘selective’ probe into bank-builder nexus Deccan Herald"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-76267974d946f70d",
-      "title": "2 men arrested for killing stray dog in Delhi; incident sparks outrage | Latest News Delhi",
-      "category": "Other Significant News",
-      "preview": "2 men arrested for killing stray dog in Delhi; incident sparks outrage | Latest News Delhi Hindustan Times",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:09:30+05:30",
-      "first_seen_at": "2026-12-14T17:14:50.361927+05:30",
-      "sources": [
-        {
-          "publisher": "Hindustan Times",
-          "requested_source": "Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZ1NDRTBiZW9QR2p6WmdoSm1rdkdzUG9FZWN4WElkNDlEZW5abk0yNE9lNHlnOUNDclB4MWhFanBsckpiblV5SHNiOF9sc2FyZnV1aUtqdnY4czYtZ0J4b2JqS0YxSXU1UXNzRnBQQnpPWjN3dzZYdnNhbmJPTGVFcWdWX2NlWE9WV01LdnJLcDh0aHZqc2NYNDNjOTdZaGN0bVVCODFiajBxZWdCdjFPQkpObkhSMS16aXBha3FIWnU0RVB0SXAyMDNDVFdFSi1IVWFxY1BfV0Rhdm0xaHVVT1BZazM3cmNnYXpjUdIB8gFBVV95cUxQZHMycVZSN0NtV3htMHQ5bjZaQW5TTlpGMFRRcElTQktFTHRneTZKYkRsajd3VVk5dUF4Unl6SXlQdDZCcmhXRnpoSmVUcWtKNElBRXhnRDBpY0JBdVRLVXNYWDZocEx6ZTVZUG85MFpFSll1YU03RDg5eHRoMzJ3NGZYWDVsVlZCc2pPSUhOUVF0UGE5Vi1uam1KX2ZQMGt5Wm9LVVBNbVA4X0N5Y3poMnVyQW1QVlJVNUJPZDJ1Z1ZkU1ozUHoyU1dURER5UktYandfal81cS1iVnFxbjFVV1RILWE4YnhGS25vSG1EWmpOQQ?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:09:30+05:30",
-          "preview": "2 men arrested for killing stray dog in Delhi; incident sparks outrage | Latest News Delhi Hindustan Times"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-6d6e498d333b98b8",
-      "title": "US To Exit UAE? Trump Weighs Shifting Ops Away From Fujairah Amid Iran's Relentless Ship Attacks",
-      "category": "International Affairs & Diplomacy",
-      "preview": "US To Exit UAE? Trump Weighs Shifting Ops Away From Fujairah Amid Iran's Relentless Ship Attacks The Times of India",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T16:05:00+05:30",
-      "first_seen_at": "2026-12-14T17:14:50.361927+05:30",
-      "sources": [
-        {
-          "publisher": "The Times of India",
-          "requested_source": "The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPRGMxU0ktYmN0WW5RZUNWTXNiazNPVTVVRVpOZHNaaHUwWFctUWtRdXNhOWE0Tk1ITkFTejJJSUVLb2lQdFRzblFXRC1rcUxRTTl3WVdrZExrbmpqMUVETTl1YTRjUlJNc1gtRzBKeHREWkpXZHAwNXhua253TTFfSGJkMlJYb3huM09aTUtRUmVIYWdOQjQwWHdFVV9lc2VyM2JGTWtCanRXZUxfTmM1eG9KM1FUcVp0MTYyeVJUN29DajA1X3ZJZmNHZTcyYlhNSnZ0dEtFbmRVUl9BTXVZaHFvaTByMi0tQUpfblZ6cUxqenJrRFFnM29OU3hGeWsxUGhKUEJ30gGLAkFVX3lxTE1pTnlITnJvSHpYY1FqQU9pWThGMHctOXNPYm9qUWlGYWpMaDVqTjJaenBOa0gzd1ZuZ1ZfZnhrVWpTTlAxSUZ3S0xSRFBPVGxsRGE0b1A0dHV0aHdZVlhlNUZIU08xVEEtSkFnUzFBMHFtaDlwWjhSTXdsZExDWWdLZEJkUHluSWk4eWZCQTFiNUtON2JsS1VaQUhycHJmbmRuUGZqc1VGR0lSa2N1UXZONW1uY0RvbFowckdERzBoWDJodG1rS2g0STNyOXhPVU5fcG1XX1lkQlRUVkRyQlJwVmQtU3N2ZWdHRkNzcHlDZ2xyQkNTeFBNNzhXU3pCZXlUdkdKenROUVJnYw?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T16:05:00+05:30",
-          "preview": "US To Exit UAE? Trump Weighs Shifting Ops Away From Fujairah Amid Iran's Relentless Ship Attacks The Times of India"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "RT-0a6e61aecb8f4473",
-      "title": "India rupee hits two-week high as inflows blunt upbeat dollar",
-      "category": "Economy, Business & Financial Markets",
-      "preview": "India rupee hits two-week high as inflows blunt upbeat dollar The Economic Times",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T15:57:27+05:30",
-      "first_seen_at": "2026-12-14T17:14:50.361927+05:30",
-      "sources": [
-        {
-          "publisher": "The Economic Times",
-          "requested_source": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPU1hPOVlXM2lsRFdWcm1zdlFSbllTZ0lKd1pwNS1xc25HT3pKNk9leWI4SjdsSWZwUGxTaVltbF81eUxrR2lrM0ZuNmdzVGQyVDRlT3hoZ2xQZmxvVzBPMVRKSWlQZGxFYnFCYWVPb2ZPMXFKQVAwNUZxOGZDa1dYb2JhTnFfWlJBM0xiQ2xvamFBOTkyYXAyY2ktY042M2ktYTRNUmdjbTExN3hnYU1raEVxV3lZanYxZHRtZXdnZWVPYzZJaDJTV3dlNktQS0xLbGhMNUt5Ynl5d2l4b3ZUdHhBb9IB3AFBVV95cUxQanRvc2RjV1lfaWswUU1zZ2lkOWpoN3lFU2dtRGpNT3hIMjJqUGxhLW5ITGxNSU9nbXU5dDNOQ0FsbnV0YVBjUURNc3NsQ2NvTE02VnhFSjk2ZEltcFJfZnFNRDFNSEVPcjBnZ1I3SjV2b3ZXRDJqZDRwSmI1UnU3NWFXXzZoTExlQlhxcVV4QW5BSl9oeVFJS1hLX2VWSHl0cThHQ2dFU3NianhXb0R6SWtxTTFkMnVQZWpCNU8yVENmeWR0d2FsQTFiSExPSzlBNktadzBhdE5lbW1k?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T15:57:27+05:30",
-          "preview": "India rupee hits two-week high as inflows blunt upbeat dollar The Economic Times"
-        },
-        {
-          "publisher": "Reuters",
-          "requested_source": "Independent cross-check sources",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMlItUXRxRURFNngxRXI5M203a25SYzUxMUJ1a2FYLUNianZBVy1QZzktczltRTdfZWlVM1VPS09QX3prMmtWbzE5Y2NkY2txVU9GRGVXakh4cTdDVXcwUG9XaE5DUjVYdFBHdGljbWJzd2ZsNi1UdmpsQ3hrM1FPVEhsTGVGcjJ1Z1lpbmdnNEZ1eDVpYVdDclYya1Z0aVJFSmI2Mk9sQldIZG9v?oc=5",
-          "link_type": "google_news_result",
-          "published_date": "2026-12-14",
-          "published_at": "2026-12-14T15:35:32+05:30",
-          "preview": "India rupee hits two-week high as inflows blunt upbeat dollar Reuters"
-        }
-      ],
-      "source_count": 2
     }
   ],
   "categories": [
